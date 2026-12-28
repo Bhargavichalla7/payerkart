@@ -12,34 +12,79 @@
   gtag('config', 'G-5KS54TFG1N');
 </script>
 <title>Why Real-Time Eligibility Verification Is the Foundation of Clean Claims</title>
-<meta name="description" content="Stale eligibility data quietly causes most claim denials. Here's how real-time eligibility verification works, why batch checks fall short, and how to build it in.">
+<meta name="description" content="Coverage can change between the check and the visit. See how real-time eligibility verification works, where batch checks fall short, and when to run it.">
 <link rel="canonical" href="https://payerkart.com/blog/real-time-eligibility-verification.html">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta property="og:site_name" content="Payerkart">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Why Real-Time Eligibility Verification Is the Foundation of Clean Claims">
-<meta property="og:description" content="Stale eligibility data quietly causes most claim denials. Here's how real-time eligibility verification works, why batch checks fall short, and how to build it in.">
+<meta property="og:description" content="Coverage can change between the check and the visit. See how real-time eligibility verification works, where batch checks fall short, and when to run it.">
 <meta property="og:url" content="https://payerkart.com/blog/real-time-eligibility-verification.html">
-<meta property="og:image" content="https://payerkart.com/og.png">
+<meta property="og:image" content="https://payerkart.com/blog/og-rt.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Why Real-Time Eligibility Verification Is the Foundation of Clean Claims">
-<meta name="twitter:description" content="Stale eligibility data quietly causes most claim denials. Here's how real-time eligibility verification works, why batch checks fall short, and how to build it in.">
-<meta name="twitter:image" content="https://payerkart.com/og.png">
+<meta name="twitter:description" content="Coverage can change between the check and the visit. See how real-time eligibility verification works, where batch checks fall short, and when to run it.">
+<meta name="twitter:image" content="https://payerkart.com/blog/og-rt.png">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="alternate icon" href="/favicon.svg">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Why Real-Time Eligibility Verification Is the Foundation of Clean Claims",
-  "description": "Stale eligibility data quietly causes most claim denials. Here's how real-time eligibility verification works, why batch checks fall short, and how to build it in.",
-  "author": { "@type": "Organization", "name": "Payerkart" },
-  "publisher": { "@type": "Organization", "name": "Payerkart" },
-  "datePublished": "2026-09-22",
-  "mainEntityOfPage": "https://payerkart.com/blog/real-time-eligibility-verification.html"
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BlogPosting",
+   "headline": "Why Real-Time Eligibility Verification Is the Foundation of Clean Claims",
+   "description": "Coverage can change between the check and the visit. See how real-time eligibility verification works, where batch checks fall short, and when to run it.",
+   "image": "https://payerkart.com/blog/og-rt.png",
+   "author": {
+    "@type": "Organization",
+    "name": "Payerkart",
+    "url": "https://payerkart.com/",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://payerkart.com/favicon.svg"
+    }
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Payerkart",
+    "url": "https://payerkart.com/",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://payerkart.com/favicon.svg"
+    }
+   },
+   "datePublished": "2026-09-22",
+   "dateModified": "2026-12-28",
+   "mainEntityOfPage": "https://payerkart.com/blog/real-time-eligibility-verification.html"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://payerkart.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog",
+     "item": "https://payerkart.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Why Real-Time Eligibility Verification Is the Foundation of Clean Claims",
+     "item": "https://payerkart.com/blog/real-time-eligibility-verification.html"
+    }
+   ]
+  }
+ ]
 }
 </script>
 <style>
@@ -51,29 +96,20 @@
   --sans:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
   --mono:'IBM Plex Mono',ui-monospace,'SF Mono',Menlo,monospace;
 }
-
-
 *{box-sizing:border-box;}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);}
 a{color:var(--accent);text-decoration:none;}
-a:hover{color:var(--accent-strong);}
-h1,h2,h3{font-family:var(--sans);letter-spacing:-0.01em;}
 .mono{font-family:var(--mono);}
 .nav-desktop{display:none;}
-@media (min-width:760px){ .nav-desktop{display:inline-block;} }
-article p{margin:0 0 18px;font-size:16.5px;line-height:1.75;color:var(--ink);}
-article h2{font-size:24px;font-weight:600;margin:44px 0 16px;}
-article h3{font-size:18px;font-weight:600;margin:32px 0 12px;}
-article ul{margin:0 0 18px;padding-left:22px;}
-article li{font-size:16.5px;line-height:1.75;margin-bottom:8px;}
-article blockquote{margin:28px 0;padding:4px 0 4px 20px;border-left:3px solid var(--accent);color:var(--muted);font-size:16px;font-style:italic;}
+@media (min-width:760px){.nav-desktop{display:inline-block;}}
+table{width:100%;border-collapse:collapse;} th,td{text-align:left;border-bottom:1px solid var(--line);}
 </style>
 <link rel="stylesheet" href="/motion.css">
 <link rel="stylesheet" href="/theme.css">
+<link rel="stylesheet" href="/blog/blog.css">
 </head>
 <body>
-
-<div style="width:100%;display:flex;flex-direction:column;background:var(--paper);color:var(--ink);">
+<div class="bl" style="width:100%;display:flex;flex-direction:column;">
 
 <!-- HEADER -->
 <div class="pk-header" style="position:sticky;top:0;z-index:40;width:100%;background:var(--paper);border-bottom:1px solid var(--line);">
@@ -84,6 +120,7 @@ article blockquote{margin:28px 0;padding:4px 0 4px 20px;border-left:3px solid va
     </a>
     <div style="display:flex;align-items:center;gap:28px;" class="mono">
       <a href="/eligibility-verification.html" class="nav-desktop" style="font-size:14px;color:var(--ink);">Eligibility</a>
+      <a href="/pre-authorization.html" class="nav-desktop" style="font-size:14px;color:var(--ink);">Pre-authorization</a>
       <a href="/claim-status.html" class="nav-desktop" style="font-size:14px;color:var(--ink);">Claim status</a>
       <a href="/ehr-integration.html" class="nav-desktop" style="font-size:14px;color:var(--ink);">EHR integration</a>
       <a href="/security.html" class="nav-desktop" style="font-size:14px;color:var(--ink);">Security</a>
@@ -91,30 +128,33 @@ article blockquote{margin:28px 0;padding:4px 0 4px 20px;border-left:3px solid va
       <a href="/resources.html" class="nav-desktop" style="font-size:14px;color:var(--ink);">Resources</a>
       <a href="/blog/" class="nav-desktop" style="font-size:14px;color:var(--accent-strong);">Blog</a>
     </div>
-    <div style="display:flex;align-items:center;gap:12px;">
+    <div style="display:flex;align-items:center;gap:12px;"><details class="bl-menu"><summary>Menu</summary><nav aria-label="Mobile"><a href="/eligibility-verification.html">Eligibility</a><a href="/pre-authorization.html">Pre-authorization</a><a href="/claim-status.html">Claim status</a><a href="/ehr-integration.html">EHR integration</a><a href="/security.html">Security</a><a href="/developers.html">Developers</a><a href="/resources.html">Resources</a><a href="/blog/">Blog</a></nav></details>
       <a href="/#demo" style="font-size:13px;font-family:var(--mono);color:var(--paper);background:var(--accent-strong);padding:10px 16px;border-radius:6px;">Book a Demo →</a>
     </div>
   </div>
 </div>
 
-<!-- ARTICLE -->
-<div style="max-width:760px;margin:0 auto;padding:56px 24px 24px;width:100%;">
-  <a href="/blog/" class="mono" style="font-size:13px;color:var(--muted);">← Back to blog</a>
-  <div class="mono" style="font-size:12px;color:var(--muted);margin:20px 0 12px;">SEP 22, 2026 · 7 MIN READ</div>
-  <h1 style="margin:0 0 24px;font-size:36px;font-weight:600;line-height:1.2;">Why Real-Time Eligibility Verification Is the Foundation of Clean Claims</h1>
-</div>
+<!-- POST -->
+<main>
+<div class="hero-band bl-head"><div class="bl-w">
+  <nav class="bl-crumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/blog/">Blog</a> / Eligibility</nav>
+  <div class="bl-hgrid"><div><span class="bl-topic">Eligibility</span><h1>Why Real-Time Eligibility Verification Is the Foundation of Clean Claims</h1><p class="bl-dek">Coverage can change between the check and the visit. Here is what a live check fixes, and the three moments to run one.</p><span class="bl-meta">By Payerkart. Updated <time datetime="2026-12-28">Dec 28, 2026</time>. 3 min read</span></div>
+  <svg class="bl-cover" viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Timeline: coverage checked on Monday ends before the visit on Friday"><rect width="640" height="420" fill="#D3F8EB"/><text x="48" y="84" font-size="24" font-weight="600" fill="#0B3B31" text-anchor="start" letter-spacing="-.01em">Checked Monday</text><text x="592" y="84" font-size="24" font-weight="600" fill="#0B3B31" text-anchor="end" letter-spacing="-.01em">Visit Friday</text><path d="M72 170H322" stroke="#04886A" stroke-width="16" stroke-linecap="round"/><path d="M394 170H568" stroke="#E8590C" stroke-width="16" stroke-linecap="round" stroke-dasharray="1 28"/><circle cx="72" cy="170" r="30" fill="#04886A"/><path d="M59 171l9 9 18-19" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="568" cy="170" r="30" fill="#E8590C"/><path d="M558 160l20 20M578 160l-20 20" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M344 128l26 84" stroke="#0B1020" stroke-width="6" stroke-linecap="round"/><text x="48" y="304" font-size="50" font-weight="800" fill="#0B1020" text-anchor="start" letter-spacing="-.03em">The plan ended</text><text x="48" y="358" font-size="50" font-weight="800" fill="#0B1020" text-anchor="start" letter-spacing="-.03em">in between.</text></svg></div>
+</div></div>
+<div class="bl-w bl-body">
+  <nav class="bl-toc" aria-label="In this guide"><b>In this guide</b><a href="#the-batch-eligibility-problem">The batch eligibility problem</a><a href="#what-real-time-actually-means">What "real-time" actually means</a><a href="#where-to-put-the-check">Where to put the check</a><a href="#why-this-is-an-integration-problem-not-a-workflow-problem">Why this is an integration problem, not a workflow problem</a><a href="#the-takeaway">The takeaway</a></nav>
+  <article>
+<details class="bl-toc-m"><summary>In this guide</summary><a href="#the-batch-eligibility-problem">The batch eligibility problem</a><a href="#what-real-time-actually-means">What "real-time" actually means</a><a href="#where-to-put-the-check">Where to put the check</a><a href="#why-this-is-an-integration-problem-not-a-workflow-problem">Why this is an integration problem, not a workflow problem</a><a href="#the-takeaway">The takeaway</a></details>
+<div class="bl-short"><b class="t">The short version</b><ul><li>A batch check tells you what was true when it ran. Coverage can end or change before the visit.</li><li>Check at scheduling, at check-in, and again before the claim goes out.</li><li>Let your system run those checks, so nobody has to remember to.</li></ul></div>
+<p>Some denials have nothing to do with coding or documentation. The coverage the front desk confirmed three weeks ago has changed: a plan lapsed, a copay went up, a patient switched employers. By the time the claim reaches the payer, the answer everyone built the visit around is out of date.</p>
 
-<article style="max-width:760px;margin:0 auto;padding:0 24px 80px;width:100%;">
+<p>Eligibility and registration errors are among the most common avoidable reasons for a denial. Many can be caught with the right check at the right moment.</p>
 
-<p>Most denied claims aren't denied because of bad coding or missing documentation. They're denied because the coverage the front desk confirmed three weeks ago has already changed — a plan lapsed, a copay shifted, a patient switched employers. By the time the claim reaches the payer, the eligibility snapshot everyone built the visit around is stale.</p>
+<h2 id="the-batch-eligibility-problem">The batch eligibility problem</h2>
 
-<p>This is the quiet failure mode behind a huge share of denials, and it's one that's almost entirely preventable with the right eligibility check at the right moment.</p>
+<p>Many teams still rely on overnight batch files, or a manual check the day before an appointment. Batch is useful for working through tomorrow's list, but it isn't the only option. Federal operating rules expect a real-time eligibility request to be answered <a href="https://www.cms.gov/files/document/december-19-admin-simp-operating-rules-presentationpdf" rel="noopener">within 20 seconds</a>.</p>
 
-<h2>The batch eligibility problem</h2>
-
-<p>Most practice management and billing systems still run eligibility checks the way they did fifteen years ago: overnight batch files, or a manual check the day before an appointment. That approach made sense when EDI 270/271 transactions were the only option and near-real-time infrastructure wasn't worth building for a single practice.</p>
-
-<p>But coverage doesn't wait for your batch window. A few things routinely break between a batch check and the actual visit:</p>
+<p>But coverage doesn't wait for your batch window. A few things can change between a batch check and the visit:</p>
 
 <ul>
   <li><strong>Coverage terminations.</strong> Employer-sponsored plans can lapse mid-month, especially around layoffs or open enrollment transitions.</li>
@@ -123,13 +163,13 @@ article blockquote{margin:28px 0;padding:4px 0 4px 20px;border-left:3px solid va
   <li><strong>Data entry drift.</strong> A transposed member ID digit or an outdated group number silently breaks the match at the payer.</li>
 </ul>
 
-<p>Every one of these turns into a denial, a resubmission cycle, and — if nobody catches it — a bad debt write-off. Multiply that across a few hundred visits a week and the eligibility gap becomes one of the largest controllable costs in the revenue cycle.</p>
+<p>Any of these can turn into a denial, a resubmission and, if nobody catches it, a write-off. Across a few hundred visits a week, that adds up.</p>
 
-<h2>What "real-time" actually means</h2>
+<h2 id="what-real-time-actually-means">What "real-time" actually means</h2>
 
-<p>Real-time eligibility verification means the check happens against the payer's current data at (or close to) the moment of care — check-in, scheduling confirmation, or claim submission — rather than on a schedule set by your batch job. In practice, that's an API call that returns an answer in seconds:</p>
+<p>Real-time eligibility verification means the check happens against the payer's current data at (or close to) the moment of care — check-in, scheduling confirmation, or claim submission — rather than on a schedule set by your batch job. In practice, that is a short API call. This example uses sample data:</p>
 
-<pre class="mono" style="background:var(--ink);color:#E2E8F0;padding:20px 18px;border-radius:10px;overflow-x:auto;font-size:13.5px;line-height:1.7;">POST /v1/eligibility
+<div class="bl-code"><span class="h">Example eligibility request and response</span><pre>POST /v1/eligibility
 {
   "patient": { "member_id": "W12345678" },
   "payer": "auto-detect",
@@ -137,26 +177,24 @@ article blockquote{margin:28px 0;padding:4px 0 4px 20px;border-left:3px solid va
 }
 
 → 200 OK
-{ "status": "active", "plan": "PPO Gold", "copay": 25 }</pre>
+{ "status": "active", "plan": "PPO Gold", "copay": 25 }</pre></div>
 
-<p>The value isn't just speed — it's <em>when</em> you get the answer. A batch file tells you what was true last night. A real-time check tells you what's true right now, while there's still time to act: collect a different copay, flag a lapsed plan before the visit happens, or route the patient to a financial counselor instead of straight to a denial three weeks later.</p>
+<p>The value isn't just speed — it's <em>when</em> you get the answer. A batch file tells you what was true last night. A real-time check tells you what's true right now, while there's still time to act: collect the right copay, flag a lapsed plan before the visit, or bring in a financial counselor early instead of finding out from a denial three weeks later.</p>
 
-<h2>Where to put the check</h2>
+<h2 id="where-to-put-the-check">Where to put the check</h2>
 
 <p>Real-time eligibility earns its keep at three points in the workflow:</p>
 
-<h3>1. At scheduling</h3>
-<p>Catching a lapsed plan when the appointment is booked — not when the patient is sitting in the waiting room — gives staff time to have the coverage conversation calmly and correctly.</p>
+<ol>
+<li><strong>At scheduling</strong>Catching a lapsed plan when the appointment is booked — not when the patient is sitting in the waiting room — gives staff time to have the coverage conversation calmly and correctly.</li>
 
-<h3>2. At check-in</h3>
-<p>A second check closes the gap between scheduling and the actual visit, which matters more than it sounds — plans change constantly, especially early in the month and around benefit renewals.</p>
+<li><strong>At check-in</strong>A second check closes the gap between scheduling and the actual visit, which matters more than it sounds — plans change constantly, especially early in the month and around benefit renewals.</li>
 
-<h3>3. Before claim submission</h3>
-<p>A final check immediately before the claim goes out catches anything that slipped through, and gives you the chance to correct the claim before it's ever exposed to a payer's adjudication engine — where a rejection costs you a full resubmission cycle instead of a five-second retry.</p>
-
+<li><strong>Before claim submission</strong>A final check immediately before the claim goes out catches anything that slipped through, and gives you the chance to correct the claim before it's ever exposed to a payer's adjudication engine — where a denial means reworking the claim instead of simply checking again.</li>
+</ol>
 <blockquote>The cheapest denial to prevent is the one that never becomes a claim in the first place.</blockquote>
 
-<h2>Why this is an integration problem, not a workflow problem</h2>
+<h2 id="why-this-is-an-integration-problem-not-a-workflow-problem">Why this is an integration problem, not a workflow problem</h2>
 
 <p>Teams often try to solve this by adding more manual checks — asking staff to re-verify coverage by phone or portal. That works, but it doesn't scale, and it burns staff time that should be going toward patients, not payer portals.</p>
 
@@ -164,24 +202,25 @@ article blockquote{margin:28px 0;padding:4px 0 4px 20px;border-left:3px solid va
 
 <p>That's the problem <a href="/eligibility-verification.html">Payerkart's eligibility endpoint</a> is built to solve: one schema, real-time responses, and payer-specific translation handled behind the API so your team builds the workflow once and it works across payers.</p>
 
-<h2>The takeaway</h2>
+<h2 id="the-takeaway">The takeaway</h2>
 
-<p>Clean claims start before the claim exists — at the moment you confirm coverage is actually what everyone believes it to be. If your eligibility checks are running on a batch schedule instead of in real time, that gap is costing you denials you'll never trace back to their real cause. Closing it is one of the highest-leverage changes an RCM team can make.</p>
-
-<div style="margin-top:48px;padding:32px;border:1px solid var(--line);border-radius:12px;background:var(--surface);display:flex;flex-direction:column;gap:14px;">
-  <h3 style="margin:0;font-size:18px;">See real-time eligibility checks in action</h3>
-  <p style="margin:0;color:var(--muted);font-size:14.5px;">Payerkart verifies eligibility and tracks claim status through one API — book a demo to get sandbox access.</p>
-  <a href="/#demo" style="font-family:var(--mono);font-size:14px;color:var(--paper);background:var(--accent-strong);padding:12px 20px;border-radius:8px;width:fit-content;">Book a Demo →</a>
+<p>Clean claims start before the claim exists — at the moment you confirm coverage is actually what everyone believes it to be. If your eligibility checks are running on a batch schedule instead of in real time, some of your denials may start there. Look at last month's eligibility denials and ask how many a check on the day would have caught.</p>
+  </article>
 </div>
-
-</article>
+<div class="bl-w">
+  <div class="cta-band bl-cta"><div><h2>See real-time eligibility checks in action</h2><p>Payerkart verifies eligibility and tracks claim status through one API. Book a demo to get sandbox access.</p></div><a href="/#demo">Book a demo</a></div>
+  <section class="bl-sec"><h2>Keep reading</h2><div class="bl-cards"><a class="bl-card" href="/blog/how-long-does-prior-authorization-take.html"><svg class="bl-cover" viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="640" height="420" fill="#E3E5FF"/><text x="48" y="112" font-size="72" font-weight="800" fill="#0B1020" text-anchor="start" letter-spacing="-.03em">72 hours</text><text x="50" y="148" font-size="22" font-weight="500" fill="#3D4660" text-anchor="start" letter-spacing="-.01em">if the request is urgent</text><text x="588" y="205" font-size="22" font-weight="500" fill="#3D4660" text-anchor="end" letter-spacing="-.01em">7 days if it is standard</text><path d="M48 222H588" stroke="#3730A3" stroke-width="4" stroke-linecap="round"/><path d="M48 212v20M588 212v20" stroke="#3730A3" stroke-width="4" stroke-linecap="round"/><rect x="48" y="250" width="66" height="96" rx="14" fill="#4F46E5"/><text x="81" y="308" font-size="24" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0">M</text><rect x="127" y="250" width="66" height="96" rx="14" fill="#4F46E5"/><text x="160" y="308" font-size="24" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0">T</text><rect x="206" y="250" width="66" height="96" rx="14" fill="#4F46E5"/><text x="239" y="308" font-size="24" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0">W</text><rect x="285" y="250" width="66" height="96" rx="14" fill="#C9CCFB"/><text x="318" y="308" font-size="24" font-weight="700" fill="#3730A3" text-anchor="middle" letter-spacing="0">T</text><rect x="364" y="250" width="66" height="96" rx="14" fill="#C9CCFB"/><text x="397" y="308" font-size="24" font-weight="700" fill="#3730A3" text-anchor="middle" letter-spacing="0">F</text><rect x="443" y="250" width="66" height="96" rx="14" fill="#C9CCFB"/><text x="476" y="308" font-size="24" font-weight="700" fill="#3730A3" text-anchor="middle" letter-spacing="0">S</text><rect x="522" y="250" width="66" height="96" rx="14" fill="#C9CCFB"/><text x="555" y="308" font-size="24" font-weight="700" fill="#3730A3" text-anchor="middle" letter-spacing="0">S</text></svg><span class="bl-topic">Prior authorization</span><h3>How Long Does Prior Authorization Take in 2026?</h3><p>Payer deadlines by plan type, a due-date calculator, and six steps that keep requests from stalling inside the hospital.</p><span class="bl-meta">Dec 28, 2026, 6 min read</span></a><a class="bl-card" href="/blog/true-cost-of-manual-eligibility-checks.html"><svg class="bl-cover" viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="640" height="420" fill="#FFE6D8"/><text x="48" y="72" font-size="23" font-weight="600" fill="#4A2A18" text-anchor="start" letter-spacing="-.01em">Phone or fax</text><rect x="48" y="88" width="400" height="46" rx="10" fill="#E8590C"/><text x="464.0" y="123" font-size="36" font-weight="800" fill="#0B1020" text-anchor="start" letter-spacing="-.03em">$8.57</text><text x="48" y="184" font-size="23" font-weight="600" fill="#4A2A18" text-anchor="start" letter-spacing="-.01em">Payer portal</text><rect x="48" y="200" width="208" height="46" rx="10" fill="#F59F6B"/><text x="272.16802800466746" y="235" font-size="36" font-weight="800" fill="#0B1020" text-anchor="start" letter-spacing="-.03em">$4.46</text><text x="48" y="296" font-size="23" font-weight="600" fill="#4A2A18" text-anchor="start" letter-spacing="-.01em">Electronic</text><rect x="48" y="312" width="93" height="46" rx="10" fill="#04886A"/><text x="157.34889148191365" y="347" font-size="36" font-weight="800" fill="#0B1020" text-anchor="start" letter-spacing="-.03em">$2.00</text></svg><span class="bl-topic">Eligibility</span><h3>What Manual Insurance Checks Really Cost Your Front Desk</h3><p>Payer portals are free to log into. Staff time isn't. Here is where the minutes go, and how to measure your own in a week.</p><span class="bl-meta">Nov 10, 2026, 3 min read</span></a><a class="bl-card" href="/blog/clearinghouse-vs-payer-api.html"><svg class="bl-cover" viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="640" height="420" fill="#DCEEFC"/><g fill="none" stroke="#5B93BD" stroke-width="4"><path d="M320 100v220"/><path d="M320 285C320 330 108 312 108 350"/><path d="M320 285C320 330 250 312 250 350"/><path d="M320 285C320 330 390 312 390 350"/><path d="M320 285C320 330 532 312 532 350"/></g><rect x="210" y="36" width="220" height="70" rx="16" fill="#fff"/><text x="320.0" y="79" font-size="21" font-weight="700" fill="#0B1020" text-anchor="middle" letter-spacing="-.02em">Hospital</text><rect x="170" y="132" width="300" height="70" rx="16" fill="#4F46E5"/><text x="320.0" y="175" font-size="21" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="-.02em">Payer API layer</text><rect x="170" y="228" width="300" height="70" rx="16" fill="#0B1020"/><text x="320.0" y="271" font-size="21" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="-.02em">Clearinghouse</text><rect x="52" y="342" width="112" height="46" rx="12" fill="#fff"/><text x="108" y="372" font-size="18" font-weight="600" fill="#3D4660" text-anchor="middle" letter-spacing="-.01em">Payer</text><rect x="194" y="342" width="112" height="46" rx="12" fill="#fff"/><text x="250" y="372" font-size="18" font-weight="600" fill="#3D4660" text-anchor="middle" letter-spacing="-.01em">Payer</text><rect x="334" y="342" width="112" height="46" rx="12" fill="#fff"/><text x="390" y="372" font-size="18" font-weight="600" fill="#3D4660" text-anchor="middle" letter-spacing="-.01em">Payer</text><rect x="476" y="342" width="112" height="46" rx="12" fill="#fff"/><text x="532" y="372" font-size="18" font-weight="600" fill="#3D4660" text-anchor="middle" letter-spacing="-.01em">Payer</text></svg><span class="bl-topic">Integration</span><h3>Clearinghouse vs. Payer API: What RCM Teams Need to Know in 2026</h3><p>They do different jobs, and many teams use both. Here is how they compare, and where each one earns its place.</p><span class="bl-meta">Sep 22, 2026, 3 min read</span></a></div></section>
+  <div class="bl-end"></div>
+</div>
+</main>
 
 <!-- FOOTER -->
-<div style="width:100%;background:var(--paper);">
+<div class="pk-footer" style="width:100%;background:var(--paper);">
   <div style="max-width:1180px;margin:0 auto;padding:32px 24px 0;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;border-top:1px solid var(--line);">
     <span class="mono" style="font-size:12px;color:var(--muted);">© 2026 Payerkart, a product of Blue Matrix Connect. Healthcare payer infrastructure.</span>
-    <div style="display:flex;gap:20px;" class="mono">
+    <div style="display:flex;flex-wrap:wrap;gap:12px 20px;" class="mono">
       <a href="/eligibility-verification.html" style="font-size:12px;color:var(--muted);">Eligibility verification</a>
+      <a href="/pre-authorization.html" style="font-size:12px;color:var(--muted);">Pre-authorization</a>
       <a href="/claim-status.html" style="font-size:12px;color:var(--muted);">Claim status</a>
       <a href="/ehr-integration.html" style="font-size:12px;color:var(--muted);">EHR integration</a>
       <a href="/for-hospitals.html" style="font-size:12px;color:var(--muted);">For hospitals</a>
@@ -198,6 +237,13 @@ article blockquote{margin:28px 0;padding:4px 0 4px 20px;border-left:3px solid va
 </div>
 
 </div>
+<script>
+/* highlight the current section in the contents list */
+(function(){var l=[].slice.call(document.querySelectorAll('.bl-toc a'));if(!l.length)return;var h=l.map(function(a){return document.getElementById(a.hash.slice(1));});
+function f(){var n=0;h.forEach(function(e,i){if(e.getBoundingClientRect().top<150)n=i;});l.forEach(function(a,i){a.classList.toggle('on',i===n);if(i===n)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');});}
+addEventListener('scroll',f,{passive:true});f();
+var m=document.querySelector('.bl-toc-m');if(m)m.addEventListener('click',function(e){if(e.target.tagName==='A')m.open=false;});})();
+</script>
 <script src="/motion.js" defer></script>
 </body>
 </html>

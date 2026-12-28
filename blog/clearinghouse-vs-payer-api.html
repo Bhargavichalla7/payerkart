@@ -12,34 +12,79 @@
   gtag('config', 'G-5KS54TFG1N');
 </script>
 <title>Clearinghouse vs. Payer API: What RCM Teams Need to Know in 2026</title>
-<meta name="description" content="Clearinghouses and direct payer APIs solve the same problem differently. Here's how they compare on speed, visibility, and cost — and when to use each.">
+<meta name="description" content="A clearinghouse and a payer API do different jobs, and many teams use both. Compare them on speed, visibility and setup, and see where each one fits.">
 <link rel="canonical" href="https://payerkart.com/blog/clearinghouse-vs-payer-api.html">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta property="og:site_name" content="Payerkart">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Clearinghouse vs. Payer API: What RCM Teams Need to Know in 2026">
-<meta property="og:description" content="Clearinghouses and direct payer APIs solve the same problem differently. Here's how they compare on speed, visibility, and cost — and when to use each.">
+<meta property="og:description" content="A clearinghouse and a payer API do different jobs, and many teams use both. Compare them on speed, visibility and setup, and see where each one fits.">
 <meta property="og:url" content="https://payerkart.com/blog/clearinghouse-vs-payer-api.html">
-<meta property="og:image" content="https://payerkart.com/og.png">
+<meta property="og:image" content="https://payerkart.com/blog/og-ch.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Clearinghouse vs. Payer API: What RCM Teams Need to Know in 2026">
-<meta name="twitter:description" content="Clearinghouses and direct payer APIs solve the same problem differently. Here's how they compare on speed, visibility, and cost — and when to use each.">
-<meta name="twitter:image" content="https://payerkart.com/og.png">
+<meta name="twitter:description" content="A clearinghouse and a payer API do different jobs, and many teams use both. Compare them on speed, visibility and setup, and see where each one fits.">
+<meta name="twitter:image" content="https://payerkart.com/blog/og-ch.png">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="alternate icon" href="/favicon.svg">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Clearinghouse vs. Payer API: What RCM Teams Need to Know in 2026",
-  "description": "Clearinghouses and direct payer APIs solve the same problem differently. Here's how they compare on speed, visibility, and cost — and when to use each.",
-  "author": { "@type": "Organization", "name": "Payerkart" },
-  "publisher": { "@type": "Organization", "name": "Payerkart" },
-  "datePublished": "2026-09-22",
-  "mainEntityOfPage": "https://payerkart.com/blog/clearinghouse-vs-payer-api.html"
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BlogPosting",
+   "headline": "Clearinghouse vs. Payer API: What RCM Teams Need to Know in 2026",
+   "description": "A clearinghouse and a payer API do different jobs, and many teams use both. Compare them on speed, visibility and setup, and see where each one fits.",
+   "image": "https://payerkart.com/blog/og-ch.png",
+   "author": {
+    "@type": "Organization",
+    "name": "Payerkart",
+    "url": "https://payerkart.com/",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://payerkart.com/favicon.svg"
+    }
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Payerkart",
+    "url": "https://payerkart.com/",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://payerkart.com/favicon.svg"
+    }
+   },
+   "datePublished": "2026-09-22",
+   "dateModified": "2026-12-28",
+   "mainEntityOfPage": "https://payerkart.com/blog/clearinghouse-vs-payer-api.html"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://payerkart.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog",
+     "item": "https://payerkart.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Clearinghouse vs. Payer API: What RCM Teams Need to Know in 2026",
+     "item": "https://payerkart.com/blog/clearinghouse-vs-payer-api.html"
+    }
+   ]
+  }
+ ]
 }
 </script>
 <style>
@@ -51,32 +96,20 @@
   --sans:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
   --mono:'IBM Plex Mono',ui-monospace,'SF Mono',Menlo,monospace;
 }
-
-
 *{box-sizing:border-box;}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);}
 a{color:var(--accent);text-decoration:none;}
-a:hover{color:var(--accent-strong);}
-h1,h2,h3{font-family:var(--sans);letter-spacing:-0.01em;}
 .mono{font-family:var(--mono);}
 .nav-desktop{display:none;}
-@media (min-width:760px){ .nav-desktop{display:inline-block;} }
-article p{margin:0 0 18px;font-size:16.5px;line-height:1.75;color:var(--ink);}
-article h2{font-size:24px;font-weight:600;margin:44px 0 16px;}
-article h3{font-size:18px;font-weight:600;margin:32px 0 12px;}
-article ul{margin:0 0 18px;padding-left:22px;}
-article li{font-size:16.5px;line-height:1.75;margin-bottom:8px;}
-table{width:100%;border-collapse:collapse;margin:28px 0;font-size:14.5px;}
-th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);}
-th{font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacing:0.04em;color:var(--muted);}
-.twrap{overflow-x:auto;}
+@media (min-width:760px){.nav-desktop{display:inline-block;}}
+table{width:100%;border-collapse:collapse;} th,td{text-align:left;border-bottom:1px solid var(--line);}
 </style>
 <link rel="stylesheet" href="/motion.css">
 <link rel="stylesheet" href="/theme.css">
+<link rel="stylesheet" href="/blog/blog.css">
 </head>
 <body>
-
-<div style="width:100%;display:flex;flex-direction:column;background:var(--paper);color:var(--ink);">
+<div class="bl" style="width:100%;display:flex;flex-direction:column;">
 
 <!-- HEADER -->
 <div class="pk-header" style="position:sticky;top:0;z-index:40;width:100%;background:var(--paper);border-bottom:1px solid var(--line);">
@@ -87,6 +120,7 @@ th{font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacin
     </a>
     <div style="display:flex;align-items:center;gap:28px;" class="mono">
       <a href="/eligibility-verification.html" class="nav-desktop" style="font-size:14px;color:var(--ink);">Eligibility</a>
+      <a href="/pre-authorization.html" class="nav-desktop" style="font-size:14px;color:var(--ink);">Pre-authorization</a>
       <a href="/claim-status.html" class="nav-desktop" style="font-size:14px;color:var(--ink);">Claim status</a>
       <a href="/ehr-integration.html" class="nav-desktop" style="font-size:14px;color:var(--ink);">EHR integration</a>
       <a href="/security.html" class="nav-desktop" style="font-size:14px;color:var(--ink);">Security</a>
@@ -94,98 +128,100 @@ th{font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacin
       <a href="/resources.html" class="nav-desktop" style="font-size:14px;color:var(--ink);">Resources</a>
       <a href="/blog/" class="nav-desktop" style="font-size:14px;color:var(--accent-strong);">Blog</a>
     </div>
-    <div style="display:flex;align-items:center;gap:12px;">
+    <div style="display:flex;align-items:center;gap:12px;"><details class="bl-menu"><summary>Menu</summary><nav aria-label="Mobile"><a href="/eligibility-verification.html">Eligibility</a><a href="/pre-authorization.html">Pre-authorization</a><a href="/claim-status.html">Claim status</a><a href="/ehr-integration.html">EHR integration</a><a href="/security.html">Security</a><a href="/developers.html">Developers</a><a href="/resources.html">Resources</a><a href="/blog/">Blog</a></nav></details>
       <a href="/#demo" style="font-size:13px;font-family:var(--mono);color:var(--paper);background:var(--accent-strong);padding:10px 16px;border-radius:6px;">Book a Demo →</a>
     </div>
   </div>
 </div>
 
-<!-- ARTICLE -->
-<div style="max-width:760px;margin:0 auto;padding:56px 24px 24px;width:100%;">
-  <a href="/blog/" class="mono" style="font-size:13px;color:var(--muted);">← Back to blog</a>
-  <div class="mono" style="font-size:12px;color:var(--muted);margin:20px 0 12px;">SEP 22, 2026 · 8 MIN READ</div>
-  <h1 style="margin:0 0 24px;font-size:36px;font-weight:600;line-height:1.2;">Clearinghouse vs. Payer API: What RCM Teams Need to Know in 2026</h1>
-</div>
-
-<article style="max-width:760px;margin:0 auto;padding:0 24px 80px;width:100%;">
-
-<p>For most of the last three decades, if you wanted to submit a claim electronically, you went through a clearinghouse. They standardized a messy world of payer formats into something billing systems could actually talk to, and for a long time, that was the only practical option.</p>
+<!-- POST -->
+<main>
+<div class="hero-band bl-head"><div class="bl-w">
+  <nav class="bl-crumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/blog/">Blog</a> / Integration</nav>
+  <div class="bl-hgrid"><div><span class="bl-topic">Integration</span><h1>Clearinghouse vs. Payer API: What RCM Teams Need to Know in 2026</h1><p class="bl-dek">They do different jobs, and many teams use both. Here is how they compare, and where each one earns its place.</p><span class="bl-meta">By Payerkart. Updated <time datetime="2026-12-28">Dec 28, 2026</time>. 3 min read</span></div>
+  <svg class="bl-cover" viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: the hospital connects to a payer API layer, which sits on a clearinghouse that reaches many payers"><rect width="640" height="420" fill="#DCEEFC"/><g fill="none" stroke="#5B93BD" stroke-width="4"><path d="M320 100v220"/><path d="M320 285C320 330 108 312 108 350"/><path d="M320 285C320 330 250 312 250 350"/><path d="M320 285C320 330 390 312 390 350"/><path d="M320 285C320 330 532 312 532 350"/></g><rect x="210" y="36" width="220" height="70" rx="16" fill="#fff"/><text x="320.0" y="79" font-size="21" font-weight="700" fill="#0B1020" text-anchor="middle" letter-spacing="-.02em">Hospital</text><rect x="170" y="132" width="300" height="70" rx="16" fill="#4F46E5"/><text x="320.0" y="175" font-size="21" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="-.02em">Payer API layer</text><rect x="170" y="228" width="300" height="70" rx="16" fill="#0B1020"/><text x="320.0" y="271" font-size="21" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="-.02em">Clearinghouse</text><rect x="52" y="342" width="112" height="46" rx="12" fill="#fff"/><text x="108" y="372" font-size="18" font-weight="600" fill="#3D4660" text-anchor="middle" letter-spacing="-.01em">Payer</text><rect x="194" y="342" width="112" height="46" rx="12" fill="#fff"/><text x="250" y="372" font-size="18" font-weight="600" fill="#3D4660" text-anchor="middle" letter-spacing="-.01em">Payer</text><rect x="334" y="342" width="112" height="46" rx="12" fill="#fff"/><text x="390" y="372" font-size="18" font-weight="600" fill="#3D4660" text-anchor="middle" letter-spacing="-.01em">Payer</text><rect x="476" y="342" width="112" height="46" rx="12" fill="#fff"/><text x="532" y="372" font-size="18" font-weight="600" fill="#3D4660" text-anchor="middle" letter-spacing="-.01em">Payer</text></svg></div>
+</div></div>
+<div class="bl-w bl-body">
+  <nav class="bl-toc" aria-label="In this guide"><b>In this guide</b><a href="#what-a-clearinghouse-actually-does">What a clearinghouse actually does</a><a href="#what-a-direct-payer-api-changes">What a direct payer API changes</a><a href="#where-a-clearinghouse-is-enough">Where a clearinghouse is enough</a><a href="#where-a-payer-api-wins">Where a payer API wins</a><a href="#the-practical-path">The practical path</a><a href="#the-takeaway">The takeaway</a></nav>
+  <article>
+<details class="bl-toc-m"><summary>In this guide</summary><a href="#what-a-clearinghouse-actually-does">What a clearinghouse actually does</a><a href="#what-a-direct-payer-api-changes">What a direct payer API changes</a><a href="#where-a-clearinghouse-is-enough">Where a clearinghouse is enough</a><a href="#where-a-payer-api-wins">Where a payer API wins</a><a href="#the-practical-path">The practical path</a><a href="#the-takeaway">The takeaway</a></details>
+<div class="bl-short"><b class="t">The short version</b><ul><li>A clearinghouse checks, translates and routes transactions between you and payers.</li><li>A payer API layer makes the answers easy for your own software to use. It can sit on top of a clearinghouse.</li><li>Keep the clearinghouse for claims. Add an API where staff are waiting for an answer.</li></ul></div>
+<p>For decades, most electronic claims have gone through a clearinghouse. Clearinghouses turned a messy world of payer formats into something billing systems could talk to, and for a long time they were the only practical option.</p>
 
 <p>That's changing. More payers now expose modern APIs directly, and a new layer of payer infrastructure platforms has emerged to sit on top of them. For RCM teams evaluating their stack in 2026, the real question isn't "clearinghouse or API" in the abstract — it's which one fits how your claims actually move.</p>
 
-<h2>What a clearinghouse actually does</h2>
+<h2 id="what-a-clearinghouse-actually-does">What a clearinghouse actually does</h2>
 
 <p>A clearinghouse takes the claim your practice management system generates, validates it against payer-specific rules, reformats it into the EDI transaction sets payers expect (837 for claims, 270/271 for eligibility, 276/277 for status), and routes it to the right payer. In return, it translates the payer's response back into something your system can read.</p>
 
 <p>That translation layer is genuinely valuable — it's why clearinghouses became the default. But it comes with structural tradeoffs that show up as friction the longer you run at scale:</p>
 
 <ul>
-  <li><strong>Batch-oriented by default.</strong> Many clearinghouse integrations still run on scheduled file transfers rather than live requests, even when the underlying payer connection could support real time.</li>
+  <li><strong>Batch habits.</strong> Some setups still run on scheduled file transfers. That is often a choice, not a limit: under federal operating rules, real-time eligibility and claim status requests should be answered <a href="https://www.cms.gov/files/document/december-19-admin-simp-operating-rules-presentationpdf" rel="noopener">within 20 seconds</a>.</li>
   <li><strong>Status visibility lag.</strong> You often find out about a rejection or denial hours or days after submission, not at the moment something goes wrong.</li>
-  <li><strong>Format standardization, not workflow.</strong> A clearinghouse gets your claim into the right shape — it doesn't help you verify eligibility or track status changes as they happen, on its own.</li>
-  <li><strong>Per-transaction and per-payer fees</strong> that add up differently than a flat API pricing model.</li>
+  <li><strong>Transactions, not workflow.</strong> A clearinghouse can carry your eligibility and claim status requests. Putting the answer in front of the right person at the right moment is still up to your software.</li>
+  <li><strong>Per-transaction and per-payer fees</strong> that can be hard to predict as volume grows.</li>
 </ul>
 
-<h2>What a direct payer API changes</h2>
+<h2 id="what-a-direct-payer-api-changes">What a direct payer API changes</h2>
 
 <p>A payer API layer — like the one Payerkart puts in front of an existing clearinghouse connection — replaces the batch/file experience with request/response calls your application makes directly: verify eligibility and check claim status, synchronously, in the same schema regardless of which payer is on the other end.</p>
 
-<div class="twrap">
-<table>
-<tr><th>Dimension</th><th>Clearinghouse</th><th>Payer API</th></tr>
-<tr><td>Eligibility checks</td><td>Often batch or portal-based</td><td>Real-time, on demand</td></tr>
-<tr><td>Claim status</td><td>Polled or delayed updates</td><td>Live status, webhook-capable</td></tr>
-<tr><td>Integration shape</td><td>EDI file formats (837, 270/271, 276/277)</td><td>JSON over HTTPS, one schema</td></tr>
-<tr><td>Multi-payer handling</td><td>Clearinghouse abstracts formats, not workflow</td><td>One API call regardless of payer</td></tr>
-<tr><td>Setup</td><td>Payer enrollment + clearinghouse onboarding</td><td>Sandbox access, existing payer relationships</td></tr>
-</table>
-</div>
+<div class="twrap hl"><table>
+<tr><th>What you compare</th><th>Clearinghouse</th><th>Payer API layer</th></tr>
+<tr><td>Eligibility checks</td><td>Real time or batch, depending on your setup</td><td>Real time, on demand</td></tr>
+<tr><td>Claim status</td><td>Available, but your system has to ask</td><td>On demand, or sent to you by webhook</td></tr>
+<tr><td>Claim submission</td><td>Yes (837)</td><td>Varies. Payerkart doesn't submit claims</td></tr>
+<tr><td>What your developers work with</td><td>EDI formats (270/271, 276/277, 837)</td><td>JSON over HTTPS, one schema</td></tr>
+<tr><td>Setup</td><td>Clearinghouse onboarding and payer enrollment</td><td>Sandbox first. Some payers may still need enrollment</td></tr>
+</table></div>
 
-<h2>Where clearinghouses still make sense</h2>
+<h2 id="where-a-clearinghouse-is-enough">Where a clearinghouse is enough</h2>
 
-<p>This isn't a case for ripping out a working clearinghouse relationship overnight. Clearinghouses still make sense when:</p>
+<p>This isn't a case for ripping out a clearinghouse that works. You may not need an API layer when:</p>
 
 <ul>
   <li>You submit low volumes and speed-to-adjudication isn't a bottleneck.</li>
   <li>Your practice management system only has a clearinghouse integration and no API layer of its own.</li>
-  <li>You need coverage for payers that genuinely have no modern API surface yet — some still don't.</li>
+  <li>The payers you bill most have no direct API of their own, and your current tools already show staff the answers they need.</li>
 </ul>
 
-<h2>Where a payer API wins</h2>
+<h2 id="where-a-payer-api-wins">Where a payer API wins</h2>
 
 <p>The API approach pulls ahead when the thing you're optimizing for is speed and visibility earlier in the revenue cycle:</p>
 
 <ul>
   <li><strong>Real-time eligibility at scheduling and check-in</strong>, not just at claim time — see our post on <a href="/blog/real-time-eligibility-verification.html">why real-time eligibility verification matters</a>.</li>
-  <li><strong>Immediate status feedback</strong> instead of waiting on a batch cycle to learn a claim was rejected.</li>
+  <li><strong>Faster status feedback</strong> instead of waiting on a batch cycle to learn a claim was denied.</li>
   <li><strong>Live status tracking</strong> via webhook instead of polling a portal or waiting for a file drop.</li>
   <li><strong>One integration surface</strong> to maintain instead of per-payer EDI quirks leaking through the clearinghouse layer.</li>
 </ul>
 
-<h2>The practical path</h2>
+<h2 id="the-practical-path">The practical path</h2>
 
-<p>Most teams don't do a clean cutover — they run both, weighting new volume toward the API path as it proves out, while keeping clearinghouse rails as a fallback for payers not yet on the API side. What matters is not treating the clearinghouse as the permanent architecture just because it's the incumbent one.</p>
+<p>You don't have to choose. Keep sending claims the way you do now, and add an API where people are waiting for an answer, such as check-in or claim follow-up. Start with one workflow, see whether it saves time, then add the next.</p>
 
-<p>Payerkart's approach is to put a single, modern API in front of an existing clearinghouse connection, rather than making you build and maintain that connection yourself: <a href="/#capabilities">eligibility verification and claim status</a> behind one schema, so adopting it is additive rather than a rip-and-replace project.</p>
+<p>Payerkart's approach is to put a single, modern API in front of an existing clearinghouse connection, rather than making you build and maintain that connection yourself: <a href="/#capabilities">eligibility verification and claim status</a> behind one schema, so it adds to what you have. Payerkart doesn't submit claims. Your clearinghouse keeps doing that.</p>
 
-<h2>The takeaway</h2>
+<h2 id="the-takeaway">The takeaway</h2>
 
-<p>Clearinghouses solved a real problem — payer format chaos — and did it well enough to become infrastructure. But "format standardization" and "fast, visible workflow" are different problems, and 2026's payer APIs are built for the second one. For RCM teams still running everything through batch files, the question worth asking isn't whether to abandon the clearinghouse, but where a direct API would remove the most friction first.</p>
-
-<div style="margin-top:48px;padding:32px;border:1px solid var(--line);border-radius:12px;background:var(--surface);display:flex;flex-direction:column;gap:14px;">
-  <h3 style="margin:0;font-size:18px;">Try the API side for yourself</h3>
-  <p style="margin:0;color:var(--muted);font-size:14.5px;">Payerkart's sandbox gives you eligibility verification and claim status through one schema, built on an existing clearinghouse connection — no payer contracts required to start testing.</p>
-  <a href="/#demo" style="font-family:var(--mono);font-size:14px;color:var(--paper);background:var(--accent-strong);padding:12px 20px;border-radius:8px;width:fit-content;">Book a Demo →</a>
+<p>Clearinghouses solved a real problem — payer format chaos — and did it well enough to become infrastructure. But "format standardization" and "fast, visible workflow" are different problems, and payer APIs are built for the second one. If your team still runs everything through batch files, ask where a live answer would save the most time, and start there.</p>
+  </article>
 </div>
-
-</article>
+<div class="bl-w">
+  <div class="cta-band bl-cta"><div><h2>Try the API side for yourself</h2><p>Payerkart's sandbox gives you eligibility verification and claim status through one schema, built on an existing clearinghouse connection.</p></div><a href="/#demo">Book a demo</a></div>
+  <section class="bl-sec"><h2>Keep reading</h2><div class="bl-cards"><a class="bl-card" href="/blog/how-long-does-prior-authorization-take.html"><svg class="bl-cover" viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="640" height="420" fill="#E3E5FF"/><text x="48" y="112" font-size="72" font-weight="800" fill="#0B1020" text-anchor="start" letter-spacing="-.03em">72 hours</text><text x="50" y="148" font-size="22" font-weight="500" fill="#3D4660" text-anchor="start" letter-spacing="-.01em">if the request is urgent</text><text x="588" y="205" font-size="22" font-weight="500" fill="#3D4660" text-anchor="end" letter-spacing="-.01em">7 days if it is standard</text><path d="M48 222H588" stroke="#3730A3" stroke-width="4" stroke-linecap="round"/><path d="M48 212v20M588 212v20" stroke="#3730A3" stroke-width="4" stroke-linecap="round"/><rect x="48" y="250" width="66" height="96" rx="14" fill="#4F46E5"/><text x="81" y="308" font-size="24" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0">M</text><rect x="127" y="250" width="66" height="96" rx="14" fill="#4F46E5"/><text x="160" y="308" font-size="24" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0">T</text><rect x="206" y="250" width="66" height="96" rx="14" fill="#4F46E5"/><text x="239" y="308" font-size="24" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0">W</text><rect x="285" y="250" width="66" height="96" rx="14" fill="#C9CCFB"/><text x="318" y="308" font-size="24" font-weight="700" fill="#3730A3" text-anchor="middle" letter-spacing="0">T</text><rect x="364" y="250" width="66" height="96" rx="14" fill="#C9CCFB"/><text x="397" y="308" font-size="24" font-weight="700" fill="#3730A3" text-anchor="middle" letter-spacing="0">F</text><rect x="443" y="250" width="66" height="96" rx="14" fill="#C9CCFB"/><text x="476" y="308" font-size="24" font-weight="700" fill="#3730A3" text-anchor="middle" letter-spacing="0">S</text><rect x="522" y="250" width="66" height="96" rx="14" fill="#C9CCFB"/><text x="555" y="308" font-size="24" font-weight="700" fill="#3730A3" text-anchor="middle" letter-spacing="0">S</text></svg><span class="bl-topic">Prior authorization</span><h3>How Long Does Prior Authorization Take in 2026?</h3><p>Payer deadlines by plan type, a due-date calculator, and six steps that keep requests from stalling inside the hospital.</p><span class="bl-meta">Dec 28, 2026, 6 min read</span></a><a class="bl-card" href="/blog/true-cost-of-manual-eligibility-checks.html"><svg class="bl-cover" viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="640" height="420" fill="#FFE6D8"/><text x="48" y="72" font-size="23" font-weight="600" fill="#4A2A18" text-anchor="start" letter-spacing="-.01em">Phone or fax</text><rect x="48" y="88" width="400" height="46" rx="10" fill="#E8590C"/><text x="464.0" y="123" font-size="36" font-weight="800" fill="#0B1020" text-anchor="start" letter-spacing="-.03em">$8.57</text><text x="48" y="184" font-size="23" font-weight="600" fill="#4A2A18" text-anchor="start" letter-spacing="-.01em">Payer portal</text><rect x="48" y="200" width="208" height="46" rx="10" fill="#F59F6B"/><text x="272.16802800466746" y="235" font-size="36" font-weight="800" fill="#0B1020" text-anchor="start" letter-spacing="-.03em">$4.46</text><text x="48" y="296" font-size="23" font-weight="600" fill="#4A2A18" text-anchor="start" letter-spacing="-.01em">Electronic</text><rect x="48" y="312" width="93" height="46" rx="10" fill="#04886A"/><text x="157.34889148191365" y="347" font-size="36" font-weight="800" fill="#0B1020" text-anchor="start" letter-spacing="-.03em">$2.00</text></svg><span class="bl-topic">Eligibility</span><h3>What Manual Insurance Checks Really Cost Your Front Desk</h3><p>Payer portals are free to log into. Staff time isn't. Here is where the minutes go, and how to measure your own in a week.</p><span class="bl-meta">Nov 10, 2026, 3 min read</span></a><a class="bl-card" href="/blog/real-time-eligibility-verification.html"><svg class="bl-cover" viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="640" height="420" fill="#D3F8EB"/><text x="48" y="84" font-size="24" font-weight="600" fill="#0B3B31" text-anchor="start" letter-spacing="-.01em">Checked Monday</text><text x="592" y="84" font-size="24" font-weight="600" fill="#0B3B31" text-anchor="end" letter-spacing="-.01em">Visit Friday</text><path d="M72 170H322" stroke="#04886A" stroke-width="16" stroke-linecap="round"/><path d="M394 170H568" stroke="#E8590C" stroke-width="16" stroke-linecap="round" stroke-dasharray="1 28"/><circle cx="72" cy="170" r="30" fill="#04886A"/><path d="M59 171l9 9 18-19" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="568" cy="170" r="30" fill="#E8590C"/><path d="M558 160l20 20M578 160l-20 20" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M344 128l26 84" stroke="#0B1020" stroke-width="6" stroke-linecap="round"/><text x="48" y="304" font-size="50" font-weight="800" fill="#0B1020" text-anchor="start" letter-spacing="-.03em">The plan ended</text><text x="48" y="358" font-size="50" font-weight="800" fill="#0B1020" text-anchor="start" letter-spacing="-.03em">in between.</text></svg><span class="bl-topic">Eligibility</span><h3>Why Real-Time Eligibility Verification Is the Foundation of Clean Claims</h3><p>Coverage can change between the check and the visit. Here is what a live check fixes, and the three moments to run one.</p><span class="bl-meta">Sep 22, 2026, 3 min read</span></a></div></section>
+  <div class="bl-end"></div>
+</div>
+</main>
 
 <!-- FOOTER -->
-<div style="width:100%;background:var(--paper);">
+<div class="pk-footer" style="width:100%;background:var(--paper);">
   <div style="max-width:1180px;margin:0 auto;padding:32px 24px 0;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;border-top:1px solid var(--line);">
     <span class="mono" style="font-size:12px;color:var(--muted);">© 2026 Payerkart, a product of Blue Matrix Connect. Healthcare payer infrastructure.</span>
-    <div style="display:flex;gap:20px;" class="mono">
+    <div style="display:flex;flex-wrap:wrap;gap:12px 20px;" class="mono">
       <a href="/eligibility-verification.html" style="font-size:12px;color:var(--muted);">Eligibility verification</a>
+      <a href="/pre-authorization.html" style="font-size:12px;color:var(--muted);">Pre-authorization</a>
       <a href="/claim-status.html" style="font-size:12px;color:var(--muted);">Claim status</a>
       <a href="/ehr-integration.html" style="font-size:12px;color:var(--muted);">EHR integration</a>
       <a href="/for-hospitals.html" style="font-size:12px;color:var(--muted);">For hospitals</a>
@@ -202,6 +238,13 @@ th{font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacin
 </div>
 
 </div>
+<script>
+/* highlight the current section in the contents list */
+(function(){var l=[].slice.call(document.querySelectorAll('.bl-toc a'));if(!l.length)return;var h=l.map(function(a){return document.getElementById(a.hash.slice(1));});
+function f(){var n=0;h.forEach(function(e,i){if(e.getBoundingClientRect().top<150)n=i;});l.forEach(function(a,i){a.classList.toggle('on',i===n);if(i===n)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');});}
+addEventListener('scroll',f,{passive:true});f();
+var m=document.querySelector('.bl-toc-m');if(m)m.addEventListener('click',function(e){if(e.target.tagName==='A')m.open=false;});})();
+</script>
 <script src="/motion.js" defer></script>
 </body>
 </html>
