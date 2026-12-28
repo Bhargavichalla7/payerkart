@@ -11,23 +11,23 @@
   gtag('js', new Date());
   gtag('config', 'G-5KS54TFG1N');
 </script>
-<title>Payerkart | Eligibility & Claim Status API for Hospital EHRs</title>
-<meta name="description" content="Verify insurance eligibility and track claim status inside your hospital's EHR through one API, backed by real clearinghouse connectivity. Live in production.">
+<title>Eligibility, Pre-Auth & Claim Status for Hospitals | Payerkart</title>
+<meta name="description" content="Payerkart helps hospitals verify insurance eligibility, get prior authorization and track claim status, without logging in to every payer portal.">
 <meta name="google-site-verification" content="l2rVyKTMptO1igdLxXalkTr6IJ1aGl0IwMnWhwPIuKk" />
 <link rel="canonical" href="https://payerkart.com/">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta property="og:site_name" content="Payerkart">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Payerkart | Eligibility & Claim Status API for Hospital EHRs">
-<meta property="og:description" content="Verify insurance eligibility and track claim status inside your hospital's EHR through one API, backed by real clearinghouse connectivity. Live in production.">
+<meta property="og:title" content="Eligibility, Pre-Auth & Claim Status for Hospitals | Payerkart">
+<meta property="og:description" content="Payerkart helps hospitals verify insurance eligibility, get prior authorization and track claim status, without logging in to every payer portal.">
 <meta property="og:url" content="https://payerkart.com/">
-<meta property="og:image" content="https://payerkart.com/og.png">
+<meta property="og:image" content="https://payerkart.com/og-home.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Payerkart | Eligibility & Claim Status API for Hospital EHRs">
-<meta name="twitter:description" content="Verify insurance eligibility and track claim status inside your hospital's EHR through one API, backed by real clearinghouse connectivity. Live in production.">
-<meta name="twitter:image" content="https://payerkart.com/og.png">
+<meta name="twitter:title" content="Eligibility, Pre-Auth & Claim Status for Hospitals | Payerkart">
+<meta name="twitter:description" content="Payerkart helps hospitals verify insurance eligibility, get prior authorization and track claim status, without logging in to every payer portal.">
+<meta name="twitter:image" content="https://payerkart.com/og-home.png">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="alternate icon" href="/favicon.svg">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
@@ -62,7 +62,7 @@
    "applicationCategory": "BusinessApplication",
    "applicationSubCategory": "Healthcare payer infrastructure API",
    "operatingSystem": "Web",
-   "description": "API that delivers insurance eligibility verification and claim status tracking into the hospital's EHR, backed by clearinghouse connectivity.",
+   "description": "Insurance eligibility verification, pre-authorization and claim status tracking for hospitals, backed by clearinghouse connectivity.",
    "url": "https://payerkart.com/",
    "publisher": {
     "@id": "https://payerkart.com/#org"
@@ -107,6 +107,49 @@ h1,h2,h3{font-family:var(--sans);letter-spacing:-0.01em;}
 .faq-item.open .faq-answer{display:block;}
 .faq-item.open .faq-mark{transform:rotate(0deg);}
 #top,#start,#capabilities,#product,#features,#why,#api,#security,#faq{scroll-margin-top:76px;}
+@media (min-width:900px){.cap-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important;}}
+
+/* Sample Community Hospital screens (hero + front desk) */
+.sch{--ok:#04684F;--okb:#D9F8ED;--fix:#A83405;--fixb:#FFE9DE;--wait:#3730A3;--waitb:#E7E8FF;background:#fff;border-radius:22px;overflow:hidden;color:#0B1020;font-family:var(--sans);text-align:left;}
+.sch b{font-weight:700;letter-spacing:-.01em;} .sch h4{margin:0 0 10px;font-size:14px;font-weight:600;color:#5A6378;} .sch ul,.sch ol{list-style:none;margin:0;padding:0;}
+.sch-top{display:flex;align-items:center;gap:11px;padding:15px 22px;background:#0B1020;color:#fff;font-size:15px;} .sch-hero .sch-top{background:#1A2145;}
+.sch-by{margin-left:auto;font-size:13px;color:#B4BCD6;white-space:nowrap;}
+.sch-logo{flex:none;width:28px;height:28px;border-radius:9px;background:var(--grad,linear-gradient(120deg,#14E0B4,#6366F1));position:relative;} .sch-logo::before,.sch-logo::after{content:"";position:absolute;background:#fff;border-radius:2px;} .sch-logo::before{left:12px;top:7px;width:4px;height:14px;} .sch-logo::after{left:7px;top:12px;width:14px;height:4px;}
+.sch-av{flex:none;display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;font-size:14px;font-weight:700;}
+.sch-av.a{background:#D9F8ED;color:#04553F;} .sch-av.b{background:#FFE0D1;color:#8A2D05;} .sch-av.c{background:#E1E3FF;color:#3730A3;} .sch-av.d{background:#FCE1EE;color:#8D1650;} .sch-av.e{background:#D9EEFC;color:#0B4A73;}
+.sch-pt{display:flex;align-items:center;gap:14px;} .sch-pt .sch-av{width:52px;height:52px;font-size:17px;} .sch-pt b{display:block;font-size:20px;line-height:1.3;letter-spacing:-.02em;} .sch-pt div>span{font-size:14.5px;color:#5A6378;}
+.sch-note{margin:14px 0 0;font-size:13.5px;color:var(--muted);}
+.sch-hero .sch-pt{padding:24px 24px 6px;}
+.sch-path{padding:16px 24px 24px!important;}
+.sch-path li{position:relative;padding:12px 0 14px 46px;} .sch-path li:not(:last-child)::before{content:"";position:absolute;left:14px;top:40px;bottom:-14px;width:2px;background:#CDEFE3;}
+.sch-path li:nth-child(2)::before{background:linear-gradient(#CDEFE3,#D8DAFF)!important;}
+.sch-path li::after{content:"";position:absolute;left:0;top:14px;width:30px;height:30px;border-radius:50%;background:#04886A url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 15.5l4.2 4.2L21 11'/%3E%3C/svg%3E") center/contain;}
+.sch-path li.now::after{box-sizing:border-box;background:#fff;border:3px solid #4F46E5;box-shadow:inset 0 0 0 5px #fff,inset 0 0 0 20px #4F46E5;}
+.sch-path small{display:block;font-size:13.5px;color:#5A6378;} .sch-path li>b{display:block;font-size:17.5px;line-height:1.35;} .sch-path li>span{font-size:14.5px;color:#5A6378;}
+.sch-money{display:flex;gap:10px;margin-top:10px;} .sch-money span{flex:1;background:#F1F4FA;border-radius:12px;padding:10px 14px;font-size:13.5px;color:#5A6378;} .sch-money strong{display:block;font-size:23px;line-height:1.2;letter-spacing:-.03em;color:#0B1020;}
+.sch-prog{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:12px;} .sch-prog i{font-style:normal;font-size:13px;color:#5A6378;border-top:6px solid #E2E6F0;border-radius:3px;padding-top:6px;} .sch-prog i.f{border-color:#4F46E5;} .sch-prog i.h{border-image:linear-gradient(90deg,#4F46E5 55%,#E2E6F0 55%) 1;color:#0B1020;font-weight:600;}
+.sch-desk{box-shadow:0 40px 90px -50px rgba(55,48,163,.6),0 0 0 1px #DDE2EE;}
+.sch-split{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr);}
+.sch-list{background:#F5F7FC;padding:18px 0 18px 18px;border-right:1px solid #E2E6F0;}
+.sch-sum{display:flex;flex-wrap:wrap;gap:6px 20px;padding:2px 18px 16px 12px;font-size:14.5px;color:#5A6378;} .sch-sum b{font-size:20px;margin-right:3px;} .sch-sum .ok b{color:var(--ok);} .sch-sum .fix b{color:var(--fix);} .sch-sum .wait b{color:var(--wait);}
+.sch-list button{display:grid;grid-template-columns:42px 40px minmax(0,1fr) auto;gap:12px;align-items:center;width:100%;text-align:left;border:1px solid transparent;border-right:0;background:none;border-radius:14px 0 0 14px;padding:12px 16px 12px 12px;color:#0B1020;font-family:var(--sans);cursor:pointer;margin-right:-1px;position:relative;}
+.sch-list button:hover{background:#EBEFF8;} .sch-list button[aria-selected=true]{background:#fff;border-color:#E2E6F0;width:calc(100% + 1px);}
+.sch-list button:focus-visible,.sch-btn:focus-visible{outline:3px solid #4F46E5;outline-offset:-3px;}
+.sch-list time{font-size:14.5px;font-weight:600;color:#5A6378;} .sch-who b{display:block;font-size:15.5px;} .sch-who>span{font-size:13.5px;color:#5A6378;}
+.sch-st{font-size:13px;font-weight:600;border-radius:9px;padding:5px 10px;white-space:nowrap;} .sch-st.ok{background:var(--okb);color:var(--ok);} .sch-st.fix{background:var(--fixb);color:var(--fix);} .sch-st.wait{background:var(--waitb);color:var(--wait);}
+.sch-detail{padding:30px 32px 32px;min-width:0;} .sch-panel[hidden],.sch [hidden]{display:none;}
+.sch-ans{display:flex;gap:16px;align-items:center;border-radius:16px;padding:20px 22px;margin:22px 0 26px;} .sch-ans.ok{background:var(--okb);} .sch-ans.fix{background:var(--fixb);} .sch-ans.wait{background:var(--waitb);}
+.sch-ans b{display:block;font-size:21px;line-height:1.25;letter-spacing:-.025em;} .sch-ans div>span{font-size:14.5px;color:#3D4660;}
+.sch-ic{flex:none;width:44px;height:44px;border-radius:50%;background:#04886A center/26px no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E");}
+.fix>.sch-ic{background-color:#C93F07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M12 5v8M12 18.2v.1'/%3E%3C/svg%3E");}
+.wait>.sch-ic{background-color:#4F46E5;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M19 12a7 7 0 1 1-2.2-5.1M19 4v4h-4'/%3E%3C/svg%3E");}
+.sch-two{display:grid;grid-template-columns:1fr 1fr;gap:32px;} .sch-two>div>span{font-size:14px;color:#5A6378;} .sch-big{font-size:26px;font-weight:800;letter-spacing:-.035em;line-height:1.1;}
+.sch-bar{height:9px;border-radius:9px;margin:12px 0 8px;background:linear-gradient(90deg,#14C9A2,#6366F1) 0/var(--w) 100% no-repeat,#E2E6F0;}
+.sch-two li{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-top:1px solid #E2E6F0;font-size:15px;} .sch-two li:first-child{border:0;padding-top:0;}
+.sch-do li{position:relative;padding:0 0 10px 22px;font-size:16px;line-height:1.5;} .sch-do li::before{content:"";position:absolute;left:3px;top:9px;width:7px;height:7px;border-radius:50%;background:#8D97B5;}
+.sch-btn{margin-top:12px;border:0;border-radius:12px;background:#3730A3;color:#fff;font:600 15.5px var(--sans);padding:13px 20px;cursor:pointer;} .sch-btn:hover{background:#2B2585;} .sch-btn[disabled]{background:#7D84A3;cursor:default;}
+@media (max-width:900px){.sch-split{grid-template-columns:minmax(0,1fr);}.sch-list{padding:14px;border-right:0;border-bottom:1px solid #E2E6F0;}.sch-list button,.sch-list button[aria-selected=true]{border-radius:14px;width:100%;margin:0;}.sch-list button{border-right:1px solid transparent;}.sch-list button[aria-selected=true]{border-color:#C9CDF7;}.sch-detail{padding:24px 22px;}}
+@media (max-width:520px){.sch-top{padding:13px 16px;font-size:14px;}.sch-by{font-size:12px;}.sch-list{padding:10px;}.sch-list button{grid-template-columns:44px minmax(0,1fr) auto;gap:8px;padding:10px 8px;}.sch-list .sch-av{display:none;}.sch-sum{gap:4px 14px;padding:4px 8px 10px;}.sch-detail{padding:22px 16px;}.sch-ans{padding:16px;gap:12px;}.sch-ans b{font-size:18.5px;}.sch-two{grid-template-columns:1fr;gap:24px;}.sch-hero .sch-pt,.sch-path{padding-left:18px!important;padding-right:18px!important;}.sch-money strong{font-size:20px;}.sch-money span{padding:10px 11px;}}
 </style>
 <link rel="stylesheet" href="/motion.css">
 <link rel="stylesheet" href="/theme.css">
@@ -124,6 +167,7 @@ h1,h2,h3{font-family:var(--sans);letter-spacing:-0.01em;}
     </a>
     <div style="display:flex;align-items:center;gap:20px;white-space:nowrap;" class="mono">
       <a href="/eligibility-verification.html" class="nav-desktop" style="font-size:14px;color:var(--ink);">Eligibility</a>
+      <a href="/pre-authorization.html" class="nav-desktop" style="font-size:14px;color:var(--ink);">Pre-authorization</a>
       <a href="/claim-status.html" class="nav-desktop" style="font-size:14px;color:var(--ink);">Claim status</a>
       <a href="/ehr-integration.html" class="nav-desktop" style="font-size:14px;color:var(--ink);">EHR integration</a>
       <a href="/security.html" class="nav-desktop" style="font-size:14px;color:var(--ink);">Security</a>
@@ -144,9 +188,9 @@ h1,h2,h3{font-family:var(--sans);letter-spacing:-0.01em;}
       <span style="width:6px;height:6px;border-radius:50%;background:var(--accent);"></span>
       Works with your hospital's EHR
     </div>
-    <h1 class="hero-h1" style="margin:0;">Eligibility and claim status, <span class="pk-grad">built into your hospital's EHR.</span></h1>
+    <h1 class="hero-h1" style="margin:0;">Eligibility, <span style="white-space:nowrap;">pre-authorization</span> and claim status, <span class="pk-grad">built for hospitals.</span></h1>
     <p style="margin:0;font-size:17px;line-height:1.6;color:var(--muted);max-width:52ch;">
-      Payerkart plugs into your hospital's existing EHR through one API, backed by real clearinghouse connectivity. Staff verify coverage and track claims without leaving the screen they already work in — no separate payer logins, no re-typing patient details, and one integration that works across commercial and government payers.
+      Payerkart plugs into your hospital's existing EHR through one API, backed by real clearinghouse connectivity. Staff verify coverage and track claims without leaving the screen they already work in. For services that need prior authorization, they submit once and our team works the request with the payer.
     </p>
     <div style="display:flex;gap:12px;flex-wrap:wrap;padding-top:6px;">
       <button onclick="openDemoModal()" style="font-family:var(--mono);font-size:14px;color:var(--paper);background:var(--accent-strong);border:none;padding:13px 22px;border-radius:8px;display:inline-flex;align-items:center;gap:8px;">Book a Demo →</button>
@@ -155,65 +199,23 @@ h1,h2,h3{font-family:var(--sans);letter-spacing:-0.01em;}
     <div style="display:flex;flex-direction:column;gap:8px;padding-top:18px;border-top:1px solid var(--line);margin-top:8px;">
       <div class="mono" style="font-size:12px;color:var(--muted);">→ Works with your hospital's EHR</div>
       <div class="mono" style="font-size:12px;color:var(--muted);">→ One schema across payers</div>
-      <div class="mono" style="font-size:12px;color:var(--muted);">→ Live with a real practice today</div>
+      <div class="mono" style="font-size:12px;color:var(--muted);">→ Eligibility checks live with a real practice today</div>
     </div>
   </div>
 
   <div style="flex:1 1 440px;min-width:280px;">
-    <div style="border:1px solid var(--line);border-radius:12px;background:var(--surface);overflow:hidden;">
-      <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:11px 14px;border-bottom:1px solid var(--line);background:var(--surface-2);">
-        <div style="display:flex;align-items:center;gap:9px;">
-          <span style="display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:5px;background:var(--accent-strong);color:var(--paper);font-size:14px;font-weight:600;line-height:1;">+</span>
-          <span style="font-size:13px;font-weight:600;">Sample Community Hospital</span>
-          <span class="mono" style="font-size:10.5px;color:var(--muted);">EHR</span>
-        </div>
-        <span class="mono" style="font-size:10.5px;color:var(--accent);border:1px solid var(--accent);border-radius:100px;padding:2px 9px;">powered by Payerkart</span>
-      </div>
-      <div style="padding:14px 14px 6px;">
-        <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px;gap:8px;flex-wrap:wrap;">
-          <span style="font-size:14px;font-weight:600;">Today's check-in queue</span>
-          <span class="mono" style="font-size:10.5px;color:var(--muted);">eligibility checked automatically</span>
-        </div>
-      </div>
-      <div style="border-top:1px solid var(--line);">
-        <div style="display:grid;grid-template-columns:44px 1.3fr 1fr 112px;gap:10px;padding:10px 12px;align-items:center;border-bottom:1px solid var(--line);background:var(--accent-soft);">
-          <span class="mono" style="font-size:11px;color:var(--muted);">08:00</span>
-          <span style="font-size:13px;font-weight:600;">Okafor, Thandi</span>
-          <span style="font-size:12px;color:var(--muted);">Commercial PPO</span>
-          <span class="mono" style="font-size:10.5px;color:var(--accent-strong);background:var(--accent-soft);border-radius:100px;padding:2px 9px;white-space:nowrap;width:fit-content;">verified</span>
-        </div>
-        <div style="display:grid;grid-template-columns:44px 1.3fr 1fr 112px;gap:10px;padding:10px 12px;align-items:center;border-bottom:1px solid var(--line);">
-          <span class="mono" style="font-size:11px;color:var(--muted);">08:30</span>
-          <span style="font-size:13px;font-weight:600;">Lindqvist, Henrik</span>
-          <span style="font-size:12px;color:var(--muted);">Commercial HMO</span>
-          <span class="mono" style="font-size:10.5px;color:var(--warn);background:var(--warn-soft);border-radius:100px;padding:2px 9px;white-space:nowrap;width:fit-content;">needs review</span>
-        </div>
-        <div style="display:grid;grid-template-columns:44px 1.3fr 1fr 112px;gap:10px;padding:10px 12px;align-items:center;border-bottom:1px solid var(--line);">
-          <span class="mono" style="font-size:11px;color:var(--muted);">09:00</span>
-          <span style="font-size:13px;font-weight:600;">Reyes, Domingo</span>
-          <span style="font-size:12px;color:var(--muted);">Regional plan</span>
-          <span class="mono" style="font-size:10.5px;color:var(--warn);background:var(--warn-soft);border-radius:100px;padding:2px 9px;white-space:nowrap;width:fit-content;">ID invalid</span>
-        </div>
-        <div style="display:grid;grid-template-columns:44px 1.3fr 1fr 112px;gap:10px;padding:10px 12px;align-items:center;border-bottom:1px solid var(--line);">
-          <span class="mono" style="font-size:11px;color:var(--muted);">10:00</span>
-          <span style="font-size:13px;font-weight:600;">Bianchi, Marco</span>
-          <span style="font-size:12px;color:var(--muted);">Government plan</span>
-          <span class="mono" style="font-size:10.5px;color:var(--muted);background:var(--surface-2);border-radius:100px;padding:2px 9px;white-space:nowrap;width:fit-content;">scheduled</span>
-        </div>
-      </div>
-      <div style="padding:14px;background:var(--surface-2);display:flex;flex-direction:column;gap:8px;">
-        <div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap;">
-          <span style="font-size:13px;font-weight:600;">Thandi Okafor · Commercial PPO</span>
-          <span class="mono" style="font-size:10.5px;color:var(--accent-strong);background:var(--accent-soft);border-radius:100px;padding:2px 9px;white-space:nowrap;width:fit-content;">active</span>
-        </div>
-        <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;">
-          <div><div class="mono" style="font-size:10px;text-transform:uppercase;letter-spacing:0.05em;color:var(--muted);">Copay</div><div style="font-size:14px;font-weight:600;">$25.00</div></div>
-          <div><div class="mono" style="font-size:10px;text-transform:uppercase;letter-spacing:0.05em;color:var(--muted);">Deductible left</div><div style="font-size:14px;font-weight:600;">$1,100</div></div>
-          <div><div class="mono" style="font-size:10px;text-transform:uppercase;letter-spacing:0.05em;color:var(--muted);">Checked</div><div style="font-size:14px;font-weight:600;">&lt;1 sec</div></div>
-        </div>
-      </div>
+    <div class="sch sch-hero">
+      <div class="sch-top"><span class="sch-logo" aria-hidden="true"></span><b>Sample Community Hospital</b><span class="sch-by">Powered by Payerkart</span></div>
+      <div class="sch-pt"><span class="sch-av a" aria-hidden="true">TO</span><div><b>Thandi Okafor</b><span>Commercial PPO, knee pain visit</span></div></div>
+      <ol class="sch-path">
+        <li class="ok"><small>Before the visit</small><b>Coverage is active</b>
+          <div class="sch-money"><span><strong>$25</strong> copay</span><span><strong>$1,100</strong> deductible left</span></div></li>
+        <li class="ok"><small>Before the MRI</small><b>Knee MRI is authorized</b><span>CPT 73721, approved through Mar 26</span></li>
+        <li class="now"><small>After the visit</small><b>Claim is with the payer</b>
+          <div class="sch-prog" role="img" aria-label="Claim progress: received, in review, not yet paid"><i class="f">Received</i><i class="h">In review</i><i>Paid</i></div></li>
+      </ol>
     </div>
-    <p class="mono" style="margin:10px 0 0;font-size:11px;color:var(--muted);">Illustrative screen, sample data.</p>
+    <p class="sch-note">Illustration with sample data.</p>
   </div>
 </div>
 
@@ -266,8 +268,8 @@ h1,h2,h3{font-family:var(--sans);letter-spacing:-0.01em;}
     </div>
     <div style="background:var(--surface);padding:24px;">
       <div class="mono" style="font-size:11px;color:var(--accent);margin-bottom:8px;">02</div>
-      <h3 style="margin:0 0 8px;font-size:17px;font-weight:600;">Two jobs, done properly</h3>
-      <p style="margin:0;color:var(--muted);font-size:14px;line-height:1.6;">Eligibility verification and claim status. Nothing else competing for attention, so both work the way a front desk and billing office need.</p>
+      <h3 style="margin:0 0 8px;font-size:17px;font-weight:600;">Three jobs, done properly</h3>
+      <p style="margin:0;color:var(--muted);font-size:14px;line-height:1.6;">Eligibility verification, pre-authorization and claim status. Nothing else competing for attention, so each works the way a front desk and billing office need.</p>
     </div>
     <div style="background:var(--surface);padding:24px;">
       <div class="mono" style="font-size:11px;color:var(--accent);margin-bottom:8px;">03</div>
@@ -339,8 +341,8 @@ h1,h2,h3{font-family:var(--sans);letter-spacing:-0.01em;}
 <div id="capabilities" style="max-width:1180px;margin:0 auto;padding:80px 24px 40px;width:100%;">
   <div style="max-width:60ch;margin-bottom:40px;">
     <div class="mono" style="font-size:12px;text-transform:uppercase;letter-spacing:0.06em;color:var(--accent-strong);margin-bottom:10px;">The workflow</div>
-    <h2 style="margin:0 0 12px;font-size:30px;font-weight:600;">Two payer workflows. One API.</h2>
-    <p style="margin:0;color:var(--muted);font-size:16px;line-height:1.6;">From checking coverage to tracking a claim to its final status, behind a single consistent schema — so switching payers never means switching integrations.</p>
+    <h2 style="margin:0 0 12px;font-size:30px;font-weight:600;">Three payer workflows. One place.</h2>
+    <p style="margin:0;color:var(--muted);font-size:16px;line-height:1.6;">Check coverage, get the service authorized, then follow the claim to its final status, whichever payer is on the other end.</p>
   </div>
 
   <div class="cap-grid" style="display:grid;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden;">
@@ -355,6 +357,14 @@ h1,h2,h3{font-family:var(--sans);letter-spacing:-0.01em;}
     <div style="background:var(--surface);padding:28px;display:flex;flex-direction:column;gap:12px;">
       <div style="display:flex;justify-content:space-between;align-items:baseline;">
         <span class="mono" style="font-size:12px;color:var(--muted);">02</span>
+      </div>
+      <h3 style="margin:0;font-size:19px;font-weight:600;">Get prior authorization</h3>
+      <p style="margin:0;color:var(--muted);font-size:14.5px;line-height:1.6;">Submit the request once with the clinical notes. We send it to the payer, follow up, and post the decision for each CPT code with its authorization number and dates.</p>
+      <a class="more" href="/pre-authorization.html" style="font-size:13px;">See pre-authorization →</a>
+    </div>
+    <div style="background:var(--surface);padding:28px;display:flex;flex-direction:column;gap:12px;">
+      <div style="display:flex;justify-content:space-between;align-items:baseline;">
+        <span class="mono" style="font-size:12px;color:var(--muted);">03</span>
         <span class="mono" style="font-size:11px;color:var(--muted);">GET /v1/claims/:id</span>
       </div>
       <h3 style="margin:0;font-size:19px;font-weight:600;">Track claim status</h3>
@@ -432,103 +442,56 @@ h1,h2,h3{font-family:var(--sans);letter-spacing:-0.01em;}
     <div style="max-width:62ch;margin-bottom:36px;">
       <div class="mono" style="font-size:12px;text-transform:uppercase;letter-spacing:0.06em;color:var(--accent-strong);margin-bottom:10px;">The product in action</div>
       <h2 style="margin:0 0 12px;font-size:30px;font-weight:600;">What your front desk sees.</h2>
-      <p style="margin:0;color:var(--muted);font-size:16px;line-height:1.6;">Payerkart is an API first, so it shows up inside the EHR your staff already use. Below is a sample check-in screen: every patient in today's queue is checked, and the result lands next to the patient, with no payer portal in sight.</p>
+      <p style="margin:0;color:var(--muted);font-size:16px;line-height:1.6;">Payerkart is an API first, so it shows up inside the EHR your staff already use. Every patient in today's queue is checked before they arrive. Pick one to see the answer, and try fixing Domingo's member ID.</p>
     </div>
 
-    <div class="ui-frame" style="border:1px solid var(--line);border-radius:12px;background:var(--surface);overflow:hidden;">
-      <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:12px 18px;border-bottom:1px solid var(--line);background:var(--surface-2);">
-        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
-          <span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:5px;background:var(--accent-strong);color:var(--paper);font-size:15px;font-weight:600;line-height:1;">+</span>
-          <span style="font-size:14px;font-weight:600;">Sample Community Hospital</span>
-          <span class="mono" style="font-size:11px;color:var(--muted);">EHR · illustrative</span>
-        </div>
-        <div class="mono" style="display:flex;gap:6px;font-size:12px;">
-          <span style="padding:5px 11px;border-radius:6px;background:var(--accent-soft);color:var(--accent-strong);">Front desk</span>
-          <span style="padding:5px 11px;color:var(--muted);">Admin</span>
-          <span style="padding:5px 11px;color:var(--muted);">API activity</span>
-        </div>
-      </div>
-
-      <div class="ui-split" style="display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);">
-        <!-- Queue -->
-        <div style="padding:22px 22px 8px;border-right:1px solid var(--line);min-width:0;">
-          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;gap:10px;flex-wrap:wrap;">
-            <h3 style="margin:0;font-size:16px;font-weight:600;">Today's check-in queue</h3>
-            <span class="mono" style="font-size:11px;color:var(--muted);">5 patients · 1 verified · 3 need attention</span>
-          </div>
-          <div style="overflow-x:auto;">
-            <div style="min-width:520px;">
-              <div class="mono" style="display:grid;grid-template-columns:52px 1.4fr 1.3fr 110px;gap:10px;padding:8px 8px;font-size:10.5px;text-transform:uppercase;letter-spacing:0.05em;color:var(--muted);border-bottom:1px solid var(--line);">
-                <span>Time</span><span>Patient</span><span>Payer / member ID</span><span>Status</span>
-              </div>
-              <div style="display:grid;grid-template-columns:52px 1.4fr 1.3fr 110px;gap:10px;padding:11px 8px;align-items:center;background:var(--accent-soft);border-bottom:1px solid var(--line);">
-                <span class="mono" style="font-size:12px;">08:00</span>
-                <span><span style="font-size:13.5px;font-weight:600;">Okafor, Thandi</span><br><span style="font-size:12px;color:var(--muted);">Active PPO, routine follow-up</span></span>
-                <span style="font-size:13px;">Commercial PPO<br><span class="mono" style="font-size:11.5px;color:var(--muted);">W284719035</span></span>
-                <span class="mono" style="font-size:11px;color:var(--accent-strong);background:var(--surface);border-radius:100px;padding:3px 10px;width:fit-content;">verified</span>
-              </div>
-              <div style="display:grid;grid-template-columns:52px 1.4fr 1.3fr 110px;gap:10px;padding:11px 8px;align-items:center;border-bottom:1px solid var(--line);">
-                <span class="mono" style="font-size:12px;">08:30</span>
-                <span><span style="font-size:13.5px;font-weight:600;">Lindqvist, Henrik</span><br><span style="font-size:12px;color:var(--muted);">Coverage lapsed at year end</span></span>
-                <span style="font-size:13px;">Commercial HMO<br><span class="mono" style="font-size:11.5px;color:var(--muted);">INACTIVE-884512</span></span>
-                <span class="mono" style="font-size:11px;color:var(--warn);background:var(--warn-soft);border-radius:100px;padding:3px 10px;width:fit-content;">needs review</span>
-              </div>
-              <div style="display:grid;grid-template-columns:52px 1.4fr 1.3fr 110px;gap:10px;padding:11px 8px;align-items:center;border-bottom:1px solid var(--line);">
-                <span class="mono" style="font-size:12px;">09:00</span>
-                <span><span style="font-size:13.5px;font-weight:600;">Reyes, Domingo</span><br><span style="font-size:12px;color:var(--muted);">Card typo at registration</span></span>
-                <span style="font-size:13px;">Regional plan<br><span class="mono" style="font-size:11.5px;color:var(--muted);">INVALID-U00917</span></span>
-                <span class="mono" style="font-size:11px;color:var(--warn);background:var(--warn-soft);border-radius:100px;padding:3px 10px;width:fit-content;">member ID invalid</span>
-              </div>
-              <div style="display:grid;grid-template-columns:52px 1.4fr 1.3fr 110px;gap:10px;padding:11px 8px;align-items:center;border-bottom:1px solid var(--line);">
-                <span class="mono" style="font-size:12px;">09:30</span>
-                <span><span style="font-size:13.5px;font-weight:600;">Sato, Keiko</span><br><span style="font-size:12px;color:var(--muted);">Payer clearinghouse outage</span></span>
-                <span style="font-size:13px;">Employer plan of Texas<br><span class="mono" style="font-size:11.5px;color:var(--muted);">XJH55821</span></span>
-                <span class="mono" style="font-size:11px;color:var(--warn);background:var(--warn-soft);border-radius:100px;padding:3px 10px;width:fit-content;">payer down, retry</span>
-              </div>
-              <div style="display:grid;grid-template-columns:52px 1.4fr 1.3fr 110px;gap:10px;padding:11px 8px;align-items:center;">
-                <span class="mono" style="font-size:12px;">10:00</span>
-                <span><span style="font-size:13.5px;font-weight:600;">Bianchi, Marco</span><br><span style="font-size:12px;color:var(--muted);">Annual wellness visit</span></span>
-                <span style="font-size:13px;">Government plan<br><span class="mono" style="font-size:11.5px;color:var(--muted);">1EG4TE5MK73</span></span>
-                <span class="mono" style="font-size:11px;color:var(--muted);background:var(--surface-2);border-radius:100px;padding:3px 10px;width:fit-content;">scheduled</span>
-              </div>
-            </div>
+    <div class="sch sch-desk" id="schDesk">
+      <div class="sch-top"><span class="sch-logo" aria-hidden="true"></span><b>Sample Community Hospital</b><span class="sch-by">Front desk, today</span></div>
+      <div class="sch-split">
+        <div class="sch-list">
+          <div class="sch-sum" aria-live="polite"><span class="ok"><b id="schOk">2</b> ready</span><span class="fix"><b id="schFx">2</b> need you</span><span class="wait"><b>1</b> retrying</span></div>
+          <div role="tablist" aria-orientation="vertical" aria-label="Sample patients checking in today">
+          <button type="button" role="tab" id="st-to" aria-controls="sp-to" aria-selected="true"><time>8:00</time><span class="sch-av a" aria-hidden="true">TO</span><span class="sch-who"><b>Thandi Okafor</b><span>Commercial PPO</span></span><span class="sch-st ok">Covered</span></button>
+          <button type="button" role="tab" id="st-hl" aria-controls="sp-hl" aria-selected="false" tabindex="-1"><time>8:30</time><span class="sch-av b" aria-hidden="true">HL</span><span class="sch-who"><b>Henrik Lindqvist</b><span>Commercial HMO</span></span><span class="sch-st fix">Plan ended</span></button>
+          <button type="button" role="tab" id="st-dr" aria-controls="sp-dr" aria-selected="false" tabindex="-1"><time>9:00</time><span class="sch-av c" aria-hidden="true">DR</span><span class="sch-who"><b>Domingo Reyes</b><span>Regional plan</span></span><span class="sch-st fix">Check ID</span></button>
+          <button type="button" role="tab" id="st-ks" aria-controls="sp-ks" aria-selected="false" tabindex="-1"><time>9:30</time><span class="sch-av d" aria-hidden="true">KS</span><span class="sch-who"><b>Keiko Sato</b><span>Employer plan</span></span><span class="sch-st wait">Retrying</span></button>
+          <button type="button" role="tab" id="st-mb" aria-controls="sp-mb" aria-selected="false" tabindex="-1"><time>10:00</time><span class="sch-av e" aria-hidden="true">MB</span><span class="sch-who"><b>Marco Bianchi</b><span>Government plan</span></span><span class="sch-st ok">Covered</span></button>
           </div>
         </div>
-
-        <!-- Detail -->
-        <div style="padding:22px;min-width:0;">
-          <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px;">
-            <h3 style="margin:0;font-size:17px;font-weight:600;">Thandi Okafor</h3>
-            <span class="mono" style="font-size:11px;color:var(--accent);border:1px solid var(--line);border-radius:6px;padding:4px 9px;">Eligibility history</span>
-          </div>
-          <div class="mono" style="display:grid;grid-template-columns:84px 1fr;gap:6px 10px;font-size:12px;margin-bottom:18px;">
-            <span style="color:var(--muted);">DOB</span><span>1984-03-12</span>
-            <span style="color:var(--muted);">Payer</span><span>Commercial PPO</span>
-            <span style="color:var(--muted);">Member ID</span><span>W284719035</span>
-          </div>
-
-          <div class="mono" style="font-size:11px;letter-spacing:0.06em;text-transform:uppercase;color:var(--muted);margin-bottom:8px;">Eligibility</div>
-          <div style="display:flex;flex-direction:column;gap:7px;font-size:13.5px;margin-bottom:16px;">
-            <div style="display:flex;gap:10px;align-items:center;"><span style="color:var(--muted);width:86px;">Coverage</span><span class="mono" style="font-size:11px;color:var(--accent-strong);background:var(--accent-soft);border-radius:100px;padding:2px 10px;">active</span></div>
-            <div style="display:flex;gap:10px;"><span style="color:var(--muted);width:86px;">Plan dates</span><span>2025-01-01 → open</span></div>
-            <div style="display:flex;gap:10px;"><span style="color:var(--muted);width:86px;">Checked</span><span>just now, in under a second</span></div>
-          </div>
-
-          <div class="mono" style="font-size:11px;letter-spacing:0.06em;text-transform:uppercase;color:var(--muted);margin-bottom:6px;">Copay</div>
-          <div style="font-size:13.5px;margin-bottom:14px;">Office visit: <strong>$25.00</strong></div>
-
-          <div class="mono" style="font-size:11px;letter-spacing:0.06em;text-transform:uppercase;color:var(--muted);margin-bottom:6px;">Deductible</div>
-          <div style="font-size:13.5px;margin-bottom:14px;">Medical: $400 met of $1,500 · <strong>$1,100 remaining</strong></div>
-
-          <div class="mono" style="font-size:11px;letter-spacing:0.06em;text-transform:uppercase;color:var(--muted);margin-bottom:6px;">Coverage by service</div>
-          <div style="display:flex;flex-direction:column;gap:6px;font-size:13.5px;">
-            <div>Office visit: <span class="mono" style="font-size:11px;color:var(--accent-strong);background:var(--accent-soft);border-radius:100px;padding:2px 9px;">covered</span></div>
-            <div>Emergency room: <span class="mono" style="font-size:11px;color:var(--accent-strong);background:var(--accent-soft);border-radius:100px;padding:2px 9px;">covered</span> <span style="color:var(--muted);">subject to $250 copay</span></div>
-          </div>
+        <div class="sch-detail" aria-live="polite">
+        <div class="sch-panel" role="tabpanel" id="sp-to" aria-labelledby="st-to">
+          <div class="sch-pt"><span class="sch-av a" aria-hidden="true">TO</span><div><b>Thandi Okafor</b><span>Born Mar 12, 1984. Commercial PPO, ID <span class="sch-id">W284719035</span></span></div></div>
+          <div class="sch-ans ok"><span class="sch-ic" aria-hidden="true"></span><div><b>Covered. Collect $25 today.</b><span>The plan is active and this visit is in network.</span></div></div>
+          <div class="sch-two"><div><h4>Deductible</h4><div class="sch-big">$1,100 left</div><div class="sch-bar" style="--w:27%"></div><span>$400 of $1,500 used</span></div>
+          <div><h4>What the plan covers</h4><ul><li><span>Office visit</span><b>$25 copay</b></li><li><span>Emergency room</span><b>$250 copay</b></li></ul></div></div>
+        </div>
+        <div class="sch-panel" role="tabpanel" id="sp-hl" aria-labelledby="st-hl" hidden>
+          <div class="sch-pt"><span class="sch-av b" aria-hidden="true">HL</span><div><b>Henrik Lindqvist</b><span>Born Sep 2, 1971. Commercial HMO, ID <span class="sch-id">H884512</span></span></div></div>
+          <div class="sch-ans fix"><span class="sch-ic" aria-hidden="true"></span><div><b>This plan ended on December 31.</b><span>The payer has no active coverage for today.</span></div></div>
+          <div class="sch-do"><h4>What to do</h4><ul><li>Ask if there is a new insurance card.</li><li>No new plan? Go over self-pay before the visit.</li></ul></div>
+        </div>
+        <div class="sch-panel" role="tabpanel" id="sp-dr" aria-labelledby="st-dr" hidden>
+          <div class="sch-pt"><span class="sch-av c" aria-hidden="true">DR</span><div><b>Domingo Reyes</b><span>Born Jun 21, 1990. Regional plan, ID <span class="sch-id">U00917</span></span></div></div>
+          <div class="sch-s1"><div class="sch-ans fix"><span class="sch-ic" aria-hidden="true"></span><div><b>The payer doesn't recognize this member ID.</b><span>It may have been mistyped at registration.</span></div></div>
+          <div class="sch-do"><h4>What to do</h4><ul><li>Compare the ID with the card.</li><li>Correct it and check again.</li></ul><button type="button" class="sch-btn" id="schFix">Correct the ID and check again</button></div></div><div class="sch-s2" hidden><div class="sch-ans ok"><span class="sch-ic" aria-hidden="true"></span><div><b>Covered. Collect $40 today.</b><span>The corrected ID matched. No portal needed.</span></div></div>
+          <div class="sch-two"><div><h4>Deductible</h4><div class="sch-big">$1,500 left</div><div class="sch-bar" style="--w:38%"></div><span>$900 of $2,400 used</span></div>
+          <div><h4>What the plan covers</h4><ul><li><span>Office visit</span><b>$40 copay</b></li><li><span>Emergency room</span><b>$300 copay</b></li></ul></div></div></div>
+        </div>
+        <div class="sch-panel" role="tabpanel" id="sp-ks" aria-labelledby="st-ks" hidden>
+          <div class="sch-pt"><span class="sch-av d" aria-hidden="true">KS</span><div><b>Keiko Sato</b><span>Born Nov 8, 1966. Employer plan, ID <span class="sch-id">XJH55821</span></span></div></div>
+          <div class="sch-ans wait"><span class="sch-ic" aria-hidden="true"></span><div><b>The payer's system isn't responding.</b><span>Payerkart is trying again on its own.</span></div></div>
+          <div class="sch-do"><h4>What to do</h4><ul><li>Nothing yet. The answer will show here when the payer replies.</li><li>Go on to the next patient.</li></ul></div>
+        </div>
+        <div class="sch-panel" role="tabpanel" id="sp-mb" aria-labelledby="st-mb" hidden>
+          <div class="sch-pt"><span class="sch-av e" aria-hidden="true">MB</span><div><b>Marco Bianchi</b><span>Born Jan 30, 1951. Government plan, ID <span class="sch-id">1EG4TE5MK73</span></span></div></div>
+          <div class="sch-ans ok"><span class="sch-ic" aria-hidden="true"></span><div><b>Covered. Nothing to collect.</b><span>A yearly wellness visit has no copay on this plan.</span></div></div>
+          <div class="sch-two"><div><h4>Deductible</h4><div class="sch-big">$60 left</div><div class="sch-bar" style="--w:75%"></div><span>$180 of $240 used</span></div>
+          <div><h4>What the plan covers</h4><ul><li><span>Wellness visit</span><b>$0</b></li><li><span>Office visit</span><b>20% of cost</b></li></ul></div></div>
+        </div>
         </div>
       </div>
     </div>
-    <p class="mono" style="margin:14px 0 0;font-size:11.5px;color:var(--muted);">Illustrative screen with sample data. The EHR view is the hospital's own; Payerkart supplies the result through the API.</p>
+    <p class="sch-note">Illustrative screen with sample data. The EHR view is the hospital's own; Payerkart supplies the result through the API.</p>
   </div>
 </div>
 
@@ -595,7 +558,7 @@ h1,h2,h3{font-family:var(--sans);letter-spacing:-0.01em;}
     <div style="flex:1 1 320px;min-width:260px;">
       <div class="mono" style="font-size:12px;text-transform:uppercase;letter-spacing:0.06em;color:var(--accent-strong);margin-bottom:10px;">Why Payerkart</div>
       <h2 style="margin:0 0 12px;font-size:26px;font-weight:600;">Built around the payer workflow, not bolted onto one.</h2>
-      <p style="margin:0;color:var(--muted);font-size:15px;line-height:1.65;max-width:48ch;">Payerkart is a focused product: eligibility verification and claim status, behind one schema and one clearinghouse connection. It isn't a general-purpose healthcare API stretched to cover payers as an afterthought — the whole product is built around the handful of requests every hospital front desk and billing team has to make to a payer, and making them consistent regardless of which payer is on the other end.</p>
+      <p style="margin:0;color:var(--muted);font-size:15px;line-height:1.65;max-width:48ch;">Payerkart is a focused product: eligibility verification, pre-authorization and claim status. It isn't a general-purpose healthcare API stretched to cover payers as an afterthought — the whole product is built around the handful of requests every hospital front desk and billing team has to make to a payer, and making them consistent regardless of which payer is on the other end.</p>
     </div>
     <div style="flex:1 1 320px;min-width:260px;display:flex;flex-direction:column;gap:16px;">
       <div style="display:flex;gap:12px;align-items:flex-start;">
@@ -718,6 +681,7 @@ h1,h2,h3{font-family:var(--sans);letter-spacing:-0.01em;}
   <h2 style="margin:0 0 24px;font-size:30px;font-weight:600;">Go deeper</h2>
   <div style="display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));">
     <a href="/eligibility-verification.html" style="display:block;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px;color:var(--ink);"><b>Eligibility verification</b><br><span style="color:var(--muted);font-size:14px;">Coverage, copay and deductible in under a second.</span></a>
+    <a href="/pre-authorization.html" style="display:block;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px;color:var(--ink);"><b>Pre-authorization</b><br><span style="color:var(--muted);font-size:14px;">Submit once. We work it with the payer.</span></a>
     <a href="/claim-status.html" style="display:block;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px;color:var(--ink);"><b>Claim status tracking</b><br><span style="color:var(--muted);font-size:14px;">Status changes and plain-language denial reasons.</span></a>
     <a href="/ehr-integration.html" style="display:block;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px;color:var(--ink);"><b>EHR integration</b><br><span style="color:var(--muted);font-size:14px;">How the adapter fits into your hospital's EHR.</span></a>
     <a href="/roi-calculator.html" style="display:block;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px;color:var(--ink);"><b>ROI calculator</b><br><span style="color:var(--muted);font-size:14px;">What manual checks cost you, with your own numbers.</span></a>
@@ -799,6 +763,7 @@ h1,h2,h3{font-family:var(--sans);letter-spacing:-0.01em;}
     <span class="mono" style="font-size:12px;color:var(--muted);">© 2026 Payerkart, a product of Blue Matrix Connect. Healthcare payer infrastructure.</span>
     <div style="display:flex;gap:8px 20px;flex-wrap:wrap;" class="mono">
       <a href="/eligibility-verification.html" style="font-size:12px;color:var(--muted);">Eligibility verification</a>
+      <a href="/pre-authorization.html" style="font-size:12px;color:var(--muted);">Pre-authorization</a>
       <a href="/claim-status.html" style="font-size:12px;color:var(--muted);">Claim status</a>
       <a href="/ehr-integration.html" style="font-size:12px;color:var(--muted);">EHR integration</a>
       <a href="/for-hospitals.html" style="font-size:12px;color:var(--muted);">For hospitals</a>
@@ -945,6 +910,27 @@ function submitDemoForm(e){
 }
 </script>
 
+<script>
+/* Front desk sample: pick a patient, fix a member ID */
+(function(){
+  var d=document.getElementById('schDesk'); if(!d) return;
+  var tabs=[].slice.call(d.querySelectorAll('[role=tab]'));
+  function show(i,focus){tabs.forEach(function(t,n){var on=n===i;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;document.getElementById(t.getAttribute('aria-controls')).hidden=!on;});if(focus)tabs[i].focus();}
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){show(i);});
+    t.addEventListener('keydown',function(e){var k=e.key,n=k==='ArrowDown'||k==='ArrowRight'?i+1:k==='ArrowUp'||k==='ArrowLeft'?i-1:k==='Home'?0:k==='End'?tabs.length-1:null;if(n===null)return;e.preventDefault();show((n+tabs.length)%tabs.length,true);});
+  });
+  var b=document.getElementById('schFix'),p=document.getElementById('sp-dr'),st=document.querySelector('#st-dr .sch-st');
+  b.addEventListener('click',function(){
+    b.disabled=true;b.textContent='Checking with the payer';
+    setTimeout(function(){
+      p.querySelector('.sch-id').textContent='U009174';p.querySelector('.sch-s1').hidden=true;p.querySelector('.sch-s2').hidden=false;
+      st.className='sch-st ok';st.textContent='Covered';document.getElementById('schOk').textContent='3';document.getElementById('schFx').textContent='1';
+      document.getElementById('st-dr').focus({preventScroll:true});
+    },800);
+  });
+})();
+</script>
 <script src="/motion.js" defer></script>
 </body>
 </html>

@@ -253,3 +253,10 @@ a.more{font-weight:600;}
 .pk-denials td:nth-child(2){color:var(--muted);}
 .pk-denials td:nth-child(3) b{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;}
 .pk-denials .note{font-size:12.5px;color:var(--muted);margin:12px 0 0;}
+
+/* ---------- menu fit: eight links ---------- */
+.nav{gap:18px;} .nav a,.pk-header a,.btn-sm{white-space:nowrap;}
+@media (max-width:1139px){.nav{display:none;}.menu-btn{display:inline-flex;}}
+.pk-header div:has(> .nav-desktop){gap:16px!important;} .pk-header .nav-desktop{font-size:13px!important;}
+@media (max-width:1139px){.pk-header div:has(> .nav-desktop){gap:10px!important;}.pk-header .nav-desktop{font-size:12px!important;}}
+@media (max-width:1039px){.pk-header .nav-desktop{display:none;}}

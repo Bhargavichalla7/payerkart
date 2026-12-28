@@ -1,11 +1,12 @@
 # Payerkart
 
-> Payerkart is a healthcare payer infrastructure API for hospitals. It delivers insurance eligibility verification and claim status tracking into the hospital's EHR through one API and one schema, backed by an established clearinghouse connection. Live in production: at one practice it cut a ~15-minute payer-portal eligibility check to under a second. A product of Blue Matrix Connect.
+> Payerkart is a healthcare payer infrastructure API for hospitals. It covers insurance eligibility verification, pre-authorization and claim status tracking. Eligibility and claim status reach the hospital's EHR through one API and one schema, backed by an established clearinghouse connection. At one live practice it cut a ~15-minute payer-portal eligibility check to under a second. A product of Blue Matrix Connect.
 
-Scope: eligibility verification and claim status tracking only. Payerkart does not submit claims and is not a clearinghouse.
+Scope: eligibility verification, pre-authorization and claim status tracking. Payerkart does not submit claims and is not a clearinghouse.
 
 ## Product
 - [Eligibility verification](https://payerkart.com/eligibility-verification.html): Real-time and overnight batch eligibility; coverage, plan dates, copay, deductible, network status, coverage by service.
+- [Pre-authorization](https://payerkart.com/pre-authorization.html): Submit a prior authorization once; the Payerkart team works it with the payer and posts decisions, authorization numbers, valid dates and units by CPT code.
 - [Claim status tracking](https://payerkart.com/claim-status.html): Poll or webhook on adjudication changes; plain-language denial reasons; remittance detail.
 - [EHR integration](https://payerkart.com/ehr-integration.html): Standard adapter contract that works with the hospital's EHR.
 - [For hospitals](https://payerkart.com/for-hospitals.html): What changes for patient access, billing and IT teams.
@@ -33,6 +34,7 @@ Scope: eligibility verification and claim status tracking only. Payerkart does n
 - [Eligibility API vs AI agents](https://payerkart.com/eligibility-api-vs-ai-agents.html)
 
 ## Blog
+- [How Long Does Prior Authorization Take in 2026?](https://payerkart.com/blog/how-long-does-prior-authorization-take.html)
 - [The real cost of checking eligibility through the payer portal](https://payerkart.com/blog/true-cost-of-manual-eligibility-checks.html)
 - [Why real-time eligibility verification is the foundation of clean claims](https://payerkart.com/blog/real-time-eligibility-verification.html)
 - [Clearinghouse vs payer API](https://payerkart.com/blog/clearinghouse-vs-payer-api.html)
