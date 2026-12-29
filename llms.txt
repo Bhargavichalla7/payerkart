@@ -1,8 +1,8 @@
 # Payerkart
 
-> Payerkart is a healthcare payer infrastructure API for hospitals. It covers insurance eligibility verification, pre-authorization and claim status tracking. Eligibility and claim status reach the hospital's EHR through one API and one schema, backed by an established clearinghouse connection. At one live practice it cut a ~15-minute payer-portal eligibility check to under a second. A product of Blue Matrix Connect.
+> Payerkart helps US hospitals and clinics verify insurance eligibility, get prior authorization and track claim status. Clinics without an IT team can use it from a web browser, with no EHR integration and no developer. Hospitals can connect it to their EHR so eligibility and claim status results appear in the patient's record. For prior authorization, staff submit once and the Payerkart team sends the request to the payer and follows up. At one live practice, an eligibility check went from about 15 minutes in a payer portal to under a second. A product of Blue Matrix Connect.
 
-Scope: eligibility verification, pre-authorization and claim status tracking. Payerkart does not submit claims and is not a clearinghouse.
+Scope: eligibility verification, pre-authorization and claim status tracking. Payerkart does not submit claims, answer phones or sort faxes, and is not a clearinghouse.
 
 ## Product
 - [Eligibility verification](https://payerkart.com/eligibility-verification.html): Real-time and overnight batch eligibility; coverage, plan dates, copay, deductible, network status, coverage by service.
@@ -10,6 +10,7 @@ Scope: eligibility verification, pre-authorization and claim status tracking. Pa
 - [Claim status tracking](https://payerkart.com/claim-status.html): Poll or webhook on adjudication changes; plain-language denial reasons; remittance detail.
 - [EHR integration](https://payerkart.com/ehr-integration.html): Standard adapter contract that works with the hospital's EHR.
 - [For hospitals](https://payerkart.com/for-hospitals.html): What changes for patient access, billing and IT teams.
+- [For clinics](https://payerkart.com/for-clinics.html): How a clinic without an IT team starts in a web browser: check insurance, scan cards, request prior authorization.
 - [Payer coverage](https://payerkart.com/payer-coverage.html): Commercial and government payers across the US via clearinghouse connectivity.
 
 
@@ -31,11 +32,11 @@ Scope: eligibility verification, pre-authorization and claim status tracking. Pa
 - [Payerkart vs payer portals](https://payerkart.com/payerkart-vs-payer-portals.html)
 - [Eligibility API vs VOB platforms](https://payerkart.com/eligibility-api-vs-vob-platforms.html)
 - [Eligibility inside the EHR vs separate tools](https://payerkart.com/eligibility-in-ehr-vs-separate-tools.html)
-- [Eligibility API vs AI agents](https://payerkart.com/eligibility-api-vs-ai-agents.html)
+- [Payerkart vs AI agents](https://payerkart.com/eligibility-api-vs-ai-agents.html)
 
 ## Blog
 - [How Long Does Prior Authorization Take in 2026?](https://payerkart.com/blog/how-long-does-prior-authorization-take.html)
-- [The real cost of checking eligibility through the payer portal](https://payerkart.com/blog/true-cost-of-manual-eligibility-checks.html)
+- [What manual insurance checks really cost your front desk](https://payerkart.com/blog/true-cost-of-manual-eligibility-checks.html)
 - [Why real-time eligibility verification is the foundation of clean claims](https://payerkart.com/blog/real-time-eligibility-verification.html)
 - [Clearinghouse vs payer API](https://payerkart.com/blog/clearinghouse-vs-payer-api.html)
 
